@@ -3,20 +3,32 @@ info:
   # Do not change the title, if the title changes, the import paths will be broken
   title: Api
   version: 0.1.0
-  description: API specification
+  description: BDCT — Baromètre Digital Communal Tunisien API
 servers:
   - url: /api
     description: Base API path
 tags:
   - name: health
     description: Health operations
+  - name: auth
+    description: Authentication
+  - name: structures
+    description: Structure management (Admin)
+  - name: sessions
+    description: Test sessions
+  - name: reports
+    description: Reports and recommendations
+  - name: analytics
+    description: Analytics and statistics
+  - name: indicators
+    description: Test indicators configuration
+
 paths:
   /healthz:
     get:
       operationId: healthCheck
       tags: [health]
       summary: Health check
-      description: Returns server health status
       responses:
         "200":
           description: Healthy
@@ -24,6 +36,635 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/HealthStatus"
+
+  # Auth
+  /auth/login:
+    post:
+      operationId: login
+      tags: [auth]
+      summary: Login
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/LoginInput"
+      responses:
+        "200":
+          description: Login successful
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/AuthResponse"
+        "401":
+          description: Invalid credentials
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+  /auth/logout:
+    post:
+      operationId: logout
+      tags: [auth]
+      summary: Logout
+      responses:
+        "200":
+          description: Logged out
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SuccessResponse"
+
+  /auth/me:
+    get:
+      operationId: getMe
+      tags: [auth]
+      summary: Get current user
+      responses:
+        "200":
+          description: Current user
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/UserWithStructure"
+        "401":
+          description: Unauthorized
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+  /auth/forgot-password:
+    post:
+      operationId: forgotPassword
+      tags: [auth]
+      summary: Request password reset
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ForgotPasswordInput"
+      responses:
+        "200":
+          description: Reset email sent
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SuccessResponse"
+
+  /auth/reset-password:
+    post:
+      operationId: resetPassword
+      tags: [auth]
+      summary: Reset password with token
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ResetPasswordInput"
+      responses:
+        "200":
+          description: Password reset
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SuccessResponse"
+
+  /auth/change-password:
+    post:
+      operationId: changePassword
+      tags: [auth]
+      summary: Change password
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ChangePasswordInput"
+      responses:
+        "200":
+          description: Password changed
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SuccessResponse"
+
+  # Admin - Structures
+  /admin/structures:
+    get:
+      operationId: listStructures
+      tags: [structures]
+      summary: List all structures (Admin)
+      parameters:
+        - name: page
+          in: query
+          schema:
+            type: integer
+        - name: limit
+          in: query
+          schema:
+            type: integer
+        - name: type
+          in: query
+          schema:
+            type: string
+        - name: status
+          in: query
+          schema:
+            type: string
+        - name: search
+          in: query
+          schema:
+            type: string
+      responses:
+        "200":
+          description: List of structures
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/StructureListResponse"
+    post:
+      operationId: createStructure
+      tags: [structures]
+      summary: Create a structure (Admin)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/StructureInput"
+      responses:
+        "201":
+          description: Structure created
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Structure"
+
+  /admin/structures/{id}:
+    get:
+      operationId: getStructure
+      tags: [structures]
+      summary: Get structure detail (Admin)
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Structure detail
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/StructureDetail"
+    patch:
+      operationId: updateStructure
+      tags: [structures]
+      summary: Update structure (Admin)
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/StructureUpdate"
+      responses:
+        "200":
+          description: Structure updated
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Structure"
+    delete:
+      operationId: deleteStructure
+      tags: [structures]
+      summary: Delete structure (Admin)
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Structure deleted
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SuccessResponse"
+
+  /admin/structures/{id}/invite:
+    post:
+      operationId: inviteUser
+      tags: [structures]
+      summary: Invite user to structure (Admin)
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/InviteUserInput"
+      responses:
+        "201":
+          description: User invited
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/User"
+
+  /admin/structures/{id}/users:
+    get:
+      operationId: listStructureUsers
+      tags: [structures]
+      summary: List users in structure (Admin)
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: List of users
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/User"
+
+  /admin/structures/{id}/reset-password:
+    post:
+      operationId: resetStructureUserPassword
+      tags: [structures]
+      summary: Reset structure user password (Admin)
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ResetUserPasswordInput"
+      responses:
+        "200":
+          description: Password reset
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SuccessResponse"
+
+  # Sessions
+  /sessions:
+    get:
+      operationId: listSessions
+      tags: [sessions]
+      summary: List sessions
+      parameters:
+        - name: structureId
+          in: query
+          schema:
+            type: string
+        - name: status
+          in: query
+          schema:
+            type: string
+        - name: modelType
+          in: query
+          schema:
+            type: string
+        - name: page
+          in: query
+          schema:
+            type: integer
+        - name: limit
+          in: query
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: List of sessions
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SessionListResponse"
+    post:
+      operationId: createSession
+      tags: [sessions]
+      summary: Create new test session
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/SessionInput"
+      responses:
+        "201":
+          description: Session created
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Session"
+
+  /sessions/{id}:
+    get:
+      operationId: getSession
+      tags: [sessions]
+      summary: Get session with responses
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Session detail
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SessionDetail"
+
+  /sessions/{id}/responses:
+    patch:
+      operationId: saveResponses
+      tags: [sessions]
+      summary: Save responses (auto-save)
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ResponsesUpdate"
+      responses:
+        "200":
+          description: Responses saved
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Session"
+
+  /sessions/{id}/submit:
+    post:
+      operationId: submitSession
+      tags: [sessions]
+      summary: Submit session (final, irreversible)
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Session submitted with scores
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SessionResults"
+
+  /sessions/{id}/results:
+    get:
+      operationId: getSessionResults
+      tags: [sessions]
+      summary: Get session results and scores
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Session results
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SessionResults"
+
+  /sessions/{id}/recommendations:
+    get:
+      operationId: getRecommendations
+      tags: [reports]
+      summary: Get AI recommendations for session
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: List of recommendations
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Recommendation"
+
+  /sessions/{id}/recommendations/generate:
+    post:
+      operationId: generateRecommendations
+      tags: [reports]
+      summary: Trigger AI recommendation generation
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Generation started
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SuccessResponse"
+
+  /sessions/{id}/report/maturity:
+    get:
+      operationId: getMaturityReport
+      tags: [reports]
+      summary: Get maturity report
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Report info or PDF
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Report"
+
+  /sessions/{id}/report/recommendations:
+    get:
+      operationId: getRecommendationsReport
+      tags: [reports]
+      summary: Get recommendations report
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Report info
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Report"
+
+  # Analytics
+  /admin/analytics:
+    get:
+      operationId: getAnalytics
+      tags: [analytics]
+      summary: Get global analytics (Admin)
+      parameters:
+        - name: period
+          in: query
+          schema:
+            type: string
+        - name: type
+          in: query
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Analytics data
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/AnalyticsResponse"
+
+  /admin/export:
+    get:
+      operationId: exportData
+      tags: [analytics]
+      summary: Export data as CSV (Admin)
+      parameters:
+        - name: format
+          in: query
+          schema:
+            type: string
+        - name: period
+          in: query
+          schema:
+            type: string
+      responses:
+        "200":
+          description: CSV file
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SuccessResponse"
+
+  /admin/sessions:
+    get:
+      operationId: listAllSessions
+      tags: [sessions]
+      summary: List all sessions across all structures (Admin)
+      parameters:
+        - name: page
+          in: query
+          schema:
+            type: integer
+        - name: limit
+          in: query
+          schema:
+            type: integer
+        - name: status
+          in: query
+          schema:
+            type: string
+        - name: modelType
+          in: query
+          schema:
+            type: string
+        - name: structureType
+          in: query
+          schema:
+            type: string
+        - name: structureId
+          in: query
+          schema:
+            type: string
+      responses:
+        "200":
+          description: All sessions
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SessionListResponse"
+
+  # Indicators config
+  /indicators/{modelType}:
+    get:
+      operationId: getIndicators
+      tags: [indicators]
+      summary: Get indicators for a model type
+      parameters:
+        - name: modelType
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Indicators list
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Indicator"
+
+  # Structure dashboard
+  /dashboard:
+    get:
+      operationId: getDashboard
+      tags: [sessions]
+      summary: Get structure dashboard data
+      responses:
+        "200":
+          description: Dashboard data
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/DashboardResponse"
+
 components:
   schemas:
     HealthStatus:
@@ -34,3 +675,698 @@ components:
       required:
         - status
 
+    ErrorResponse:
+      type: object
+      properties:
+        error:
+          type: string
+      required:
+        - error
+
+    SuccessResponse:
+      type: object
+      properties:
+        success:
+          type: boolean
+        message:
+          type: ["string", "null"]
+      required:
+        - success
+
+    LoginInput:
+      type: object
+      properties:
+        email:
+          type: string
+        password:
+          type: string
+      required:
+        - email
+        - password
+
+    ForgotPasswordInput:
+      type: object
+      properties:
+        email:
+          type: string
+      required:
+        - email
+
+    ResetPasswordInput:
+      type: object
+      properties:
+        token:
+          type: string
+        newPassword:
+          type: string
+      required:
+        - token
+        - newPassword
+
+    ChangePasswordInput:
+      type: object
+      properties:
+        currentPassword:
+          type: string
+        newPassword:
+          type: string
+      required:
+        - currentPassword
+        - newPassword
+
+    AuthResponse:
+      type: object
+      properties:
+        token:
+          type: string
+        user:
+          $ref: "#/components/schemas/User"
+        structure:
+          $ref: "#/components/schemas/Structure"
+      required:
+        - token
+        - user
+
+    User:
+      type: object
+      properties:
+        id:
+          type: string
+        email:
+          type: string
+        role:
+          type: string
+        structureId:
+          type: ["string", "null"]
+        createdAt:
+          type: string
+      required:
+        - id
+        - email
+        - role
+        - createdAt
+
+    UserWithStructure:
+      type: object
+      properties:
+        id:
+          type: string
+        email:
+          type: string
+        role:
+          type: string
+        structureId:
+          type: ["string", "null"]
+        structure:
+          $ref: "#/components/schemas/Structure"
+        createdAt:
+          type: string
+      required:
+        - id
+        - email
+        - role
+        - createdAt
+
+    Structure:
+      type: object
+      properties:
+        id:
+          type: string
+        name:
+          type: string
+        type:
+          type: string
+        status:
+          type: string
+        assignedModels:
+          type: array
+          items:
+            type: string
+        city:
+          type: ["string", "null"]
+        region:
+          type: ["string", "null"]
+        phone:
+          type: ["string", "null"]
+        size:
+          type: ["string", "null"]
+        referentEmail:
+          type: ["string", "null"]
+        createdAt:
+          type: string
+      required:
+        - id
+        - name
+        - type
+        - status
+        - assignedModels
+        - createdAt
+
+    StructureDetail:
+      type: object
+      properties:
+        id:
+          type: string
+        name:
+          type: string
+        type:
+          type: string
+        status:
+          type: string
+        assignedModels:
+          type: array
+          items:
+            type: string
+        city:
+          type: ["string", "null"]
+        region:
+          type: ["string", "null"]
+        phone:
+          type: ["string", "null"]
+        size:
+          type: ["string", "null"]
+        referentEmail:
+          type: ["string", "null"]
+        createdAt:
+          type: string
+        users:
+          type: array
+          items:
+            $ref: "#/components/schemas/User"
+        sessions:
+          type: array
+          items:
+            $ref: "#/components/schemas/Session"
+      required:
+        - id
+        - name
+        - type
+        - status
+        - assignedModels
+        - createdAt
+        - users
+        - sessions
+
+    StructureListResponse:
+      type: object
+      properties:
+        structures:
+          type: array
+          items:
+            $ref: "#/components/schemas/Structure"
+        total:
+          type: integer
+        page:
+          type: integer
+        limit:
+          type: integer
+      required:
+        - structures
+        - total
+        - page
+        - limit
+
+    StructureInput:
+      type: object
+      properties:
+        name:
+          type: string
+        type:
+          type: string
+        referentEmail:
+          type: string
+        assignedModels:
+          type: array
+          items:
+            type: string
+        city:
+          type: string
+        region:
+          type: string
+        phone:
+          type: string
+        size:
+          type: string
+      required:
+        - name
+        - type
+        - referentEmail
+        - assignedModels
+
+    StructureUpdate:
+      type: object
+      properties:
+        name:
+          type: string
+        status:
+          type: string
+        assignedModels:
+          type: array
+          items:
+            type: string
+        city:
+          type: string
+        region:
+          type: string
+        phone:
+          type: string
+        size:
+          type: string
+
+    InviteUserInput:
+      type: object
+      properties:
+        email:
+          type: string
+        role:
+          type: string
+        password:
+          type: string
+      required:
+        - email
+        - role
+        - password
+
+    ResetUserPasswordInput:
+      type: object
+      properties:
+        userId:
+          type: string
+        newPassword:
+          type: string
+      required:
+        - userId
+        - newPassword
+
+    Session:
+      type: object
+      properties:
+        id:
+          type: string
+        structureId:
+          type: string
+        modelType:
+          type: string
+        status:
+          type: string
+        maturityLevel:
+          type: ["integer", "null"]
+        globalScore:
+          type: ["number", "null"]
+        startedAt:
+          type: string
+        submittedAt:
+          type: ["string", "null"]
+        lastSavedAt:
+          type: string
+        structure:
+          $ref: "#/components/schemas/Structure"
+      required:
+        - id
+        - structureId
+        - modelType
+        - status
+        - startedAt
+        - lastSavedAt
+
+    SessionDetail:
+      type: object
+      properties:
+        id:
+          type: string
+        structureId:
+          type: string
+        modelType:
+          type: string
+        status:
+          type: string
+        maturityLevel:
+          type: ["integer", "null"]
+        globalScore:
+          type: ["number", "null"]
+        responses:
+          type: object
+        scores:
+          type: object
+        startedAt:
+          type: string
+        submittedAt:
+          type: ["string", "null"]
+        lastSavedAt:
+          type: string
+        structure:
+          $ref: "#/components/schemas/Structure"
+      required:
+        - id
+        - structureId
+        - modelType
+        - status
+        - responses
+        - startedAt
+        - lastSavedAt
+
+    SessionListResponse:
+      type: object
+      properties:
+        sessions:
+          type: array
+          items:
+            $ref: "#/components/schemas/Session"
+        total:
+          type: integer
+        page:
+          type: integer
+        limit:
+          type: integer
+      required:
+        - sessions
+        - total
+        - page
+        - limit
+
+    SessionInput:
+      type: object
+      properties:
+        modelType:
+          type: string
+      required:
+        - modelType
+
+    ResponsesUpdate:
+      type: object
+      properties:
+        responses:
+          type: object
+      required:
+        - responses
+
+    SessionResults:
+      type: object
+      properties:
+        id:
+          type: string
+        modelType:
+          type: string
+        status:
+          type: string
+        maturityLevel:
+          type: ["integer", "null"]
+        globalScore:
+          type: ["number", "null"]
+        scores:
+          type: object
+        axisScores:
+          type: object
+        maturityLabel:
+          type: ["string", "null"]
+        maturityColor:
+          type: ["string", "null"]
+        structure:
+          $ref: "#/components/schemas/Structure"
+        submittedAt:
+          type: ["string", "null"]
+      required:
+        - id
+        - modelType
+        - status
+
+    Recommendation:
+      type: object
+      properties:
+        id:
+          type: string
+        sessionId:
+          type: string
+        indicatorId:
+          type: string
+        indicatorName:
+          type: string
+        maturityLevel:
+          type: integer
+        priority:
+          type: string
+        diagnosis:
+          type: string
+        quickWins:
+          type: array
+          items:
+            type: string
+        mediumTerm:
+          type: array
+          items:
+            type: string
+        longTerm:
+          type: array
+          items:
+            type: string
+        kpis:
+          type: array
+          items:
+            type: string
+        references:
+          type: array
+          items:
+            type: string
+        targetLevel:
+          type: string
+        status:
+          type: string
+        generatedAt:
+          type: string
+      required:
+        - id
+        - sessionId
+        - indicatorId
+        - indicatorName
+        - maturityLevel
+        - priority
+        - status
+        - generatedAt
+
+    Report:
+      type: object
+      properties:
+        id:
+          type: string
+        sessionId:
+          type: string
+        type:
+          type: string
+        pdfUrl:
+          type: ["string", "null"]
+        status:
+          type: string
+        generatedAt:
+          type: string
+      required:
+        - id
+        - sessionId
+        - type
+        - status
+        - generatedAt
+
+    Indicator:
+      type: object
+      properties:
+        id:
+          type: string
+        modelType:
+          type: string
+        subdimension:
+          type: string
+        axis:
+          type: integer
+        axisLabel:
+          type: string
+        definition:
+          type: string
+        references:
+          type: array
+          items:
+            type: string
+        questions:
+          type: array
+          items:
+            $ref: "#/components/schemas/IndicatorQuestion"
+        kpiField:
+          $ref: "#/components/schemas/KpiField"
+        thresholds:
+          type: object
+      required:
+        - id
+        - modelType
+        - subdimension
+        - axis
+        - axisLabel
+        - definition
+        - references
+        - questions
+        - kpiField
+        - thresholds
+
+    IndicatorQuestion:
+      type: object
+      properties:
+        id:
+          type: string
+        phase:
+          type: string
+        weight:
+          type: number
+        label:
+          type: string
+        proof:
+          type: string
+      required:
+        - id
+        - phase
+        - weight
+        - label
+        - proof
+
+    KpiField:
+      type: object
+      properties:
+        label:
+          type: string
+        unit:
+          type: string
+        formula:
+          type: string
+        helpText:
+          type: string
+      required:
+        - label
+        - unit
+        - formula
+        - helpText
+
+    AnalyticsResponse:
+      type: object
+      properties:
+        totalStructures:
+          type: integer
+        activeStructures:
+          type: integer
+        totalSessions:
+          type: integer
+        sessionsInProgress:
+          type: integer
+        sessionsSubmitted:
+          type: integer
+        sessionsThisMonth:
+          type: integer
+        avgMaturityLevel:
+          type: ["number", "null"]
+        structuresByType:
+          type: array
+          items:
+            $ref: "#/components/schemas/CountByKey"
+        sessionsByModel:
+          type: array
+          items:
+            $ref: "#/components/schemas/CountByKey"
+        maturityDistribution:
+          type: array
+          items:
+            $ref: "#/components/schemas/CountByKey"
+        sessionsByMonth:
+          type: array
+          items:
+            $ref: "#/components/schemas/CountByKey"
+        recentActivity:
+          type: array
+          items:
+            $ref: "#/components/schemas/ActivityItem"
+      required:
+        - totalStructures
+        - activeStructures
+        - totalSessions
+        - sessionsInProgress
+        - sessionsSubmitted
+        - sessionsThisMonth
+        - structuresByType
+        - sessionsByModel
+        - maturityDistribution
+        - sessionsByMonth
+        - recentActivity
+
+    CountByKey:
+      type: object
+      properties:
+        key:
+          type: string
+        count:
+          type: integer
+        label:
+          type: ["string", "null"]
+      required:
+        - key
+        - count
+
+    ActivityItem:
+      type: object
+      properties:
+        id:
+          type: string
+        type:
+          type: string
+        description:
+          type: string
+        structureName:
+          type: string
+        timestamp:
+          type: string
+      required:
+        - id
+        - type
+        - description
+        - structureName
+        - timestamp
+
+    DashboardResponse:
+      type: object
+      properties:
+        structure:
+          $ref: "#/components/schemas/Structure"
+        currentMaturityLevel:
+          type: ["integer", "null"]
+        currentScore:
+          type: ["number", "null"]
+        totalCompleted:
+          type: integer
+        sessionsInProgress:
+          type: array
+          items:
+            $ref: "#/components/schemas/Session"
+        completedSessions:
+          type: array
+          items:
+            $ref: "#/components/schemas/Session"
+        progressionHistory:
+          type: array
+          items:
+            $ref: "#/components/schemas/ProgressionPoint"
+      required:
+        - structure
+        - totalCompleted
+        - sessionsInProgress
+        - completedSessions
+        - progressionHistory
+
+    ProgressionPoint:
+      type: object
+      properties:
+        date:
+          type: string
+        score:
+          type: number
+        maturityLevel:
+          type: integer
+        modelType:
+          type: string
+      required:
+        - date
+        - score
+        - maturityLevel
+        - modelType

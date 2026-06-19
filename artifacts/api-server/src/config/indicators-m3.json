@@ -1,0 +1,2740 @@
+[
+  {
+    "id": "M3-1.1",
+    "modelType": "M3",
+    "subdimension": "Gouvernance IT par les données (Data-Driven)",
+    "axis": 1,
+    "axisLabel": "Organisationnel",
+    "references": [
+      "COBIT 2019 APO01",
+      "ISO 38500",
+      "CMMI V3.0 OPM"
+    ],
+    "definition": "Gouvernance IT pilotée par la donnée avec métriques en temps réel, tableaux de bord dynamiques et comité stratégique data",
+    "questions": [
+      {
+        "id": "M3-1.1-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Un cadre de gouvernance IT by data avec OKRs numériques est-il formalisé ?",
+        "proof": "Cadre OKR/KPI numérique validé par le COMEX"
+      },
+      {
+        "id": "M3-1.1-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Les décisions IT stratégiques sont-elles basées sur des analytics en temps réel ?",
+        "proof": "Tableau de bord décisionnel IT en temps réel opérationnel"
+      },
+      {
+        "id": "M3-1.1-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "L'efficacité de la gouvernance data-driven est-elle mesurée par rapport aux décisions historiques ?",
+        "proof": "Rapport comparatif performance décisions data-driven vs intuition"
+      },
+      {
+        "id": "M3-1.1-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "La gouvernance IT évolue-t-elle vers l'IA prescriptive pour optimiser les décisions ?",
+        "proof": "Feuille de route vers l'IA prescriptive dans la gouvernance IT"
+      }
+    ],
+    "kpiField": {
+      "label": "Taux de décisions IT basées sur des données",
+      "unit": "%",
+      "formula": "(décisions IT justifiées par analytics / décisions IT totales) × 100",
+      "helpText": "Indiquez le pourcentage de décisions IT stratégiques qui sont justifiées par des données analytiques documentées"
+    },
+    "thresholds": {
+      "L1": 20,
+      "L2": 40,
+      "L3": 60,
+      "L4": 80,
+      "L5": 95
+    }
+  },
+  {
+    "id": "M3-1.2",
+    "modelType": "M3",
+    "subdimension": "Architecture d'entreprise intégrée (EA)",
+    "axis": 1,
+    "axisLabel": "Organisationnel",
+    "references": [
+      "TOGAF 10",
+      "COBIT 2019 APO03",
+      "Zachman"
+    ],
+    "definition": "Architecture d'entreprise formalisée (business, applicative, données, technique) alignée sur la stratégie",
+    "questions": [
+      {
+        "id": "M3-1.2-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Une architecture d'entreprise (EA) complète (4 couches) est-elle documentée et maintenue ?",
+        "proof": "Référentiel EA documenté selon un framework reconnu (TOGAF, FEAF...)"
+      },
+      {
+        "id": "M3-1.2-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Tous les projets IT sont-ils évalués pour leur conformité à l'EA avant approbation ?",
+        "proof": "Processus de revue EA des projets IT avec gate review"
+      },
+      {
+        "id": "M3-1.2-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "L'EA est-elle auditée annuellement pour sa pertinence et sa complétude ?",
+        "proof": "Rapport d'audit EA annuel"
+      },
+      {
+        "id": "M3-1.2-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "L'EA évolue-t-elle vers des architectures cloud-native et microservices ?",
+        "proof": "Feuille de route vers cloud-native / API-first dans l'EA"
+      }
+    ],
+    "kpiField": {
+      "label": "Taux de conformité des projets IT à l'EA",
+      "unit": "%",
+      "formula": "(projets IT conformes à l'EA / projets IT lancés) × 100",
+      "helpText": "Indiquez le pourcentage de projets IT approuvés qui sont conformes à l'architecture d'entreprise définie"
+    },
+    "thresholds": {
+      "L1": 10,
+      "L2": 30,
+      "L3": 60,
+      "L4": 85,
+      "L5": 97
+    }
+  },
+  {
+    "id": "M3-1.3",
+    "modelType": "M3",
+    "subdimension": "Gestion stratégique des fournisseurs IT",
+    "axis": 1,
+    "axisLabel": "Organisationnel",
+    "references": [
+      "ISO 44001",
+      "COBIT 2019 APO10",
+      "ITIL 4 SRM"
+    ],
+    "definition": "Gestion proactive du portefeuille fournisseurs IT avec évaluation de performance, SLAs contractuels et stratégie de sortie",
+    "questions": [
+      {
+        "id": "M3-1.3-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Une stratégie fournisseurs IT avec segmentation et SLAs contractuels est-elle définie ?",
+        "proof": "Stratégie de gestion fournisseurs IT avec matrice de segmentation"
+      },
+      {
+        "id": "M3-1.3-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Les performances fournisseurs IT sont-elles évaluées trimestriellement via des scorecards ?",
+        "proof": "Scorecards trimestriels fournisseurs IT"
+      },
+      {
+        "id": "M3-1.3-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Le risque de dépendance fournisseur (vendor lock-in) est-il évalué et mitigé ?",
+        "proof": "Analyse de risque vendor lock-in et stratégie de sortie"
+      },
+      {
+        "id": "M3-1.3-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "Les fournisseurs sont-ils impliqués dans l'innovation et co-création numérique ?",
+        "proof": "Programme de co-innovation avec fournisseurs IT"
+      }
+    ],
+    "kpiField": {
+      "label": "Taux de SLAs fournisseurs IT respectés",
+      "unit": "%",
+      "formula": "(SLAs fournisseurs respectés / SLAs contractuels définis) × 100",
+      "helpText": "Indiquez le pourcentage des engagements de niveaux de service (SLAs) contractuels des fournisseurs IT qui ont été respectés"
+    },
+    "thresholds": {
+      "L1": 50,
+      "L2": 70,
+      "L3": 85,
+      "L4": 95,
+      "L5": 99
+    }
+  },
+  {
+    "id": "M3-1.4",
+    "modelType": "M3",
+    "subdimension": "Gestion des talents et compétences IT stratégiques",
+    "axis": 1,
+    "axisLabel": "Organisationnel",
+    "references": [
+      "SFIA 8",
+      "CMMI V3.0 OPM",
+      "ISO 30414"
+    ],
+    "definition": "Stratégie RH-IT alignée sur la transformation numérique avec GPEC numérique, plans de succession et centres d'excellence",
+    "questions": [
+      {
+        "id": "M3-1.4-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Une GPEC numérique (compétences cibles, gaps, plans de succession) est-elle formalisée ?",
+        "proof": "GPEC numérique avec référentiel de compétences IT (SFIA ou équivalent)"
+      },
+      {
+        "id": "M3-1.4-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Des Centres d'Excellence (CoE) ou guildes numériques sont-ils opérationnels ?",
+        "proof": "Rapport d'activité des Centres d'Excellence numériques"
+      },
+      {
+        "id": "M3-1.4-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Les compétences numériques clés sont-elles mesurées et les gaps comblés dans les délais ?",
+        "proof": "Rapport de progression des compétences vs GPEC cible"
+      },
+      {
+        "id": "M3-1.4-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "L'organisation anticipe-t-elle les besoins en compétences émergentes (IA, cloud, quantum) ?",
+        "proof": "Veille et plan d'anticipation des compétences numériques émergentes"
+      }
+    ],
+    "kpiField": {
+      "label": "Taux de postes IT critiques pourvus en interne",
+      "unit": "%",
+      "formula": "(postes IT critiques pourvus en interne / postes IT critiques total) × 100",
+      "helpText": "Indiquez le pourcentage des postes IT considérés comme critiques qui sont pourvus par des ressources internes qualifiées"
+    },
+    "thresholds": {
+      "L1": 20,
+      "L2": 40,
+      "L3": 60,
+      "L4": 80,
+      "L5": 90
+    }
+  },
+  {
+    "id": "M3-1.5",
+    "modelType": "M3",
+    "subdimension": "Modèle économique numérique optimisé",
+    "axis": 1,
+    "axisLabel": "Organisationnel",
+    "references": [
+      "COBIT 2019 APO06",
+      "ISO 38500",
+      "TBM Council"
+    ],
+    "definition": "Modèle de coûts IT transparent, optimisé et aligné sur la valeur business via Technology Business Management",
+    "questions": [
+      {
+        "id": "M3-1.5-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Un modèle TBM (Technology Business Management) ou équivalent est-il en place ?",
+        "proof": "Rapport TBM ou cost transparency IT par tour/domaine business"
+      },
+      {
+        "id": "M3-1.5-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Les coûts IT sont-ils alloués aux unités métier selon les services consommés ?",
+        "proof": "Rapport de refacturation IT par business unit"
+      },
+      {
+        "id": "M3-1.5-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Le ROI de chaque investissement numérique majeur est-il calculé et publié ?",
+        "proof": "Rapport ROI par investissement IT avec benchmark sectoriel"
+      },
+      {
+        "id": "M3-1.5-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "L'optimisation continue des coûts IT (FinOps pour le cloud) est-elle pratiquée ?",
+        "proof": "Programme FinOps ou cloud cost optimization opérationnel"
+      }
+    ],
+    "kpiField": {
+      "label": "ROI moyen des investissements IT (%)",
+      "unit": "%",
+      "formula": "((gains générés - coût IT) / coût IT) × 100",
+      "helpText": "Indiquez le retour sur investissement moyen des projets IT majeurs réalisés (gains mesurables divisés par l'investissement total)"
+    },
+    "thresholds": {
+      "L1": 0,
+      "L2": 10,
+      "L3": 25,
+      "L4": 50,
+      "L5": 80
+    }
+  },
+  {
+    "id": "M3-1.6",
+    "modelType": "M3",
+    "subdimension": "Transformation agile et DevOps",
+    "axis": 1,
+    "axisLabel": "Organisationnel",
+    "references": [
+      "SAFe 6.0",
+      "DORA Metrics",
+      "CMMI V3.0"
+    ],
+    "definition": "Adoption des méthodes agiles et DevOps pour accélérer la livraison IT et améliorer la qualité",
+    "questions": [
+      {
+        "id": "M3-1.6-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Un programme de transformation agile et DevOps est-il formalisé et gouverné ?",
+        "proof": "Programme de transformation agile/DevOps avec métriques DORA"
+      },
+      {
+        "id": "M3-1.6-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Au moins 70% des équipes IT travaillent-elles en mode agile (Scrum, Kanban, SAFe) ?",
+        "proof": "Rapport de couverture agile des équipes IT"
+      },
+      {
+        "id": "M3-1.6-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Les métriques DORA (deployment frequency, MTTR, change failure rate) sont-elles mesurées ?",
+        "proof": "Tableau de bord DORA metrics"
+      },
+      {
+        "id": "M3-1.6-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "La maturité agile/DevOps est-elle évaluée et un programme d'amélioration est-il en place ?",
+        "proof": "Rapport d'évaluation maturité agile et plan d'amélioration"
+      }
+    ],
+    "kpiField": {
+      "label": "Fréquence de déploiement (Deployment Frequency)",
+      "unit": "déploiements/semaine",
+      "formula": "Nombre de déploiements en production / semaines",
+      "helpText": "Indiquez le nombre moyen de déploiements en production par semaine sur les 12 derniers mois"
+    },
+    "thresholds": {
+      "L1": 0.1,
+      "L2": 0.5,
+      "L3": 2,
+      "L4": 5,
+      "L5": 20
+    }
+  },
+  {
+    "id": "M3-1.7",
+    "modelType": "M3",
+    "subdimension": "Durabilité et numérique responsable",
+    "axis": 1,
+    "axisLabel": "Organisationnel",
+    "references": [
+      "GRI 305",
+      "Green IT",
+      "ISO 14001",
+      "ADEME"
+    ],
+    "definition": "Intégration des critères de durabilité environnementale dans la stratégie et les opérations numériques",
+    "questions": [
+      {
+        "id": "M3-1.7-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Une politique de numérique responsable (Green IT) est-elle formalisée ?",
+        "proof": "Politique numérique responsable avec engagements chiffrés"
+      },
+      {
+        "id": "M3-1.7-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "L'empreinte carbone du SI est-elle calculée et des actions de réduction mises en place ?",
+        "proof": "Bilan carbone IT avec plan de réduction"
+      },
+      {
+        "id": "M3-1.7-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Les progrès vers les objectifs Green IT sont-ils mesurés et reportés ?",
+        "proof": "Rapport de performance Green IT"
+      },
+      {
+        "id": "M3-1.7-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "L'organisation vise-t-elle la neutralité carbone de son SI à l'horizon 2030 ?",
+        "proof": "Feuille de route neutralité carbone SI avec jalons"
+      }
+    ],
+    "kpiField": {
+      "label": "Émissions CO2 du SI (tonnes eq CO2/an)",
+      "unit": "tCO2eq",
+      "formula": "Bilan carbone IT total (serveurs + postes + réseau + déplacements IT)",
+      "helpText": "Indiquez les émissions de CO2 équivalent générées par votre système d'information (énergie consommée, matériel, déplacements) en tonnes par an"
+    },
+    "thresholds": {
+      "L1": 500,
+      "L2": 300,
+      "L3": 150,
+      "L4": 75,
+      "L5": 30
+    }
+  },
+  {
+    "id": "M3-1.8",
+    "modelType": "M3",
+    "subdimension": "Gestion du portefeuille applicatif",
+    "axis": 1,
+    "axisLabel": "Organisationnel",
+    "references": [
+      "COBIT 2019 BAI09",
+      "Gartner APM"
+    ],
+    "definition": "Rationalisation et optimisation du portefeuille applicatif (cartographie, décommissionnement, modernisation)",
+    "questions": [
+      {
+        "id": "M3-1.8-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Une cartographie complète du portefeuille applicatif (valeur, coût, risque, cycle de vie) est-elle maintenue ?",
+        "proof": "Cartographie applicative TIME (Tolerate, Invest, Migrate, Eliminate)"
+      },
+      {
+        "id": "M3-1.8-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Un plan de rationalisation applicative (décommissionnement, modernisation) est-il exécuté ?",
+        "proof": "Rapport d'exécution du plan de rationalisation applicative"
+      },
+      {
+        "id": "M3-1.8-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Les coûts de maintenance des legacy systems sont-ils suivis et optimisés ?",
+        "proof": "Rapport de coût de maintenance applicative avec trend"
+      },
+      {
+        "id": "M3-1.8-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "La modernisation applicative intègre-t-elle cloud-native, API-first et microservices ?",
+        "proof": "Feuille de route de modernisation applicative avec cloud-native"
+      }
+    ],
+    "kpiField": {
+      "label": "Taux d'applications legacy (fin de vie)",
+      "unit": "%",
+      "formula": "(applications EOL / applications totales) × 100",
+      "helpText": "Indiquez le pourcentage d'applications de votre portefeuille considérées comme en fin de vie (EOL) ou obsolètes"
+    },
+    "thresholds": {
+      "L1": 60,
+      "L2": 40,
+      "L3": 25,
+      "L4": 10,
+      "L5": 5
+    }
+  },
+  {
+    "id": "M3-2.1",
+    "modelType": "M3",
+    "subdimension": "Cloud hybride et multi-cloud",
+    "axis": 2,
+    "axisLabel": "Technologique",
+    "references": [
+      "NIST SP 800-145",
+      "ISO 27017",
+      "CSA CCM"
+    ],
+    "definition": "Adoption d'une stratégie cloud hybride/multi-cloud avec sécurité, portabilité et optimisation des coûts",
+    "questions": [
+      {
+        "id": "M3-2.1-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Une stratégie cloud (hybride ou multi-cloud) est-elle formalisée avec critères de workload placement ?",
+        "proof": "Stratégie cloud documentée avec critères de placement des workloads"
+      },
+      {
+        "id": "M3-2.1-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Au moins 40% des workloads sont-ils migrés vers le cloud ?",
+        "proof": "Rapport de migration cloud avec état d'avancement"
+      },
+      {
+        "id": "M3-2.1-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Les coûts cloud sont-ils optimisés via FinOps (right-sizing, réservations) ?",
+        "proof": "Rapport FinOps avec économies réalisées"
+      },
+      {
+        "id": "M3-2.1-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "L'organisation pratique-t-elle l'automatisation cloud (IaC, GitOps) ?",
+        "proof": "Couverture Infrastructure as Code et pipelines GitOps"
+      }
+    ],
+    "kpiField": {
+      "label": "Part des workloads dans le cloud",
+      "unit": "%",
+      "formula": "(workloads cloud / workloads totaux) × 100",
+      "helpText": "Indiquez le pourcentage des applications et workloads IT hébergés dans le cloud (public, privé ou hybride)"
+    },
+    "thresholds": {
+      "L1": 5,
+      "L2": 20,
+      "L3": 40,
+      "L4": 65,
+      "L5": 85
+    }
+  },
+  {
+    "id": "M3-2.2",
+    "modelType": "M3",
+    "subdimension": "Cybersécurité avancée (Zero Trust)",
+    "axis": 2,
+    "axisLabel": "Technologique",
+    "references": [
+      "NIST SP 800-207 Zero Trust",
+      "ISO 27001:2022",
+      "CMMI V3.0 SEC"
+    ],
+    "definition": "Architecture de sécurité Zero Trust avec détection avancée, threat hunting et réponse automatisée",
+    "questions": [
+      {
+        "id": "M3-2.2-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Une architecture Zero Trust est-elle définie et un plan de mise en œuvre formalisé ?",
+        "proof": "Architecture Zero Trust documentée avec roadmap de déploiement"
+      },
+      {
+        "id": "M3-2.2-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Un SOC (Security Operations Center) interne ou managé est-il opérationnel 24/7 ?",
+        "proof": "Contrat SOC ou rapport d'activité SOC interne"
+      },
+      {
+        "id": "M3-2.2-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Des exercices de red team / purple team sont-ils réalisés au moins semestriellement ?",
+        "proof": "Rapport d'exercice red team ou purple team"
+      },
+      {
+        "id": "M3-2.2-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "L'IA / machine learning est-il utilisé pour la détection des menaces et la réponse automatisée ?",
+        "proof": "Solution SOAR ou XDR avec IA opérationnelle"
+      }
+    ],
+    "kpiField": {
+      "label": "MTTD (Mean Time To Detect) en heures",
+      "unit": "heures",
+      "formula": "Somme des délais de détection / incidents",
+      "helpText": "Indiquez le temps moyen de détection d'un incident de sécurité en heures (de l'occurrence à la détection par le SOC)"
+    },
+    "thresholds": {
+      "L1": 720,
+      "L2": 168,
+      "L3": 48,
+      "L4": 4,
+      "L5": 0.5
+    }
+  },
+  {
+    "id": "M3-2.3",
+    "modelType": "M3",
+    "subdimension": "Plateforme Data et Analytics avancée",
+    "axis": 2,
+    "axisLabel": "Technologique",
+    "references": [
+      "DAMA DMBOK 2",
+      "ISO 8000",
+      "NIST Big Data"
+    ],
+    "definition": "Plateforme data centralisée (data lake/lakehouse) avec self-service analytics, data catalog et data mesh",
+    "questions": [
+      {
+        "id": "M3-2.3-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Une plateforme data centralisée (data lake, data warehouse ou lakehouse) est-elle déployée ?",
+        "proof": "Architecture plateforme data documentée et opérationnelle"
+      },
+      {
+        "id": "M3-2.3-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Le self-service analytics est-il disponible pour les équipes métier (sans dépendance IT) ?",
+        "proof": "Rapport d'adoption du self-service analytics par les métiers"
+      },
+      {
+        "id": "M3-2.3-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "La qualité et la gouvernance des données (data catalog, lineage) sont-elles assurées ?",
+        "proof": "Data catalog opérationnel avec lineage des données critiques"
+      },
+      {
+        "id": "M3-2.3-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "L'organisation évolue-t-elle vers le data mesh avec domaines data autonomes ?",
+        "proof": "Feuille de route data mesh avec domaines pilotes"
+      }
+    ],
+    "kpiField": {
+      "label": "Taux d'équipes métier utilisant le self-service analytics",
+      "unit": "%",
+      "formula": "(équipes métier avec accès et usage analytics / équipes totales) × 100",
+      "helpText": "Indiquez le pourcentage des équipes métier qui utilisent activement des outils de self-service analytics sans passer par l'IT"
+    },
+    "thresholds": {
+      "L1": 5,
+      "L2": 15,
+      "L3": 35,
+      "L4": 60,
+      "L5": 85
+    }
+  },
+  {
+    "id": "M3-2.4",
+    "modelType": "M3",
+    "subdimension": "Intelligence artificielle et machine learning opérationnel",
+    "axis": 2,
+    "axisLabel": "Technologique",
+    "references": [
+      "ISO/IEC 42001 AI",
+      "NIST AI RMF",
+      "EU AI Act"
+    ],
+    "definition": "Déploiement de modèles IA/ML en production avec MLOps, gouvernance AI et mesure d'impact",
+    "questions": [
+      {
+        "id": "M3-2.4-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Une stratégie IA avec cas d'usage priorisés et cadre de gouvernance AI est-elle formalisée ?",
+        "proof": "Stratégie IA validée avec AI governance framework"
+      },
+      {
+        "id": "M3-2.4-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Au moins 3 modèles IA/ML sont-ils déployés en production avec MLOps ?",
+        "proof": "Catalogue des modèles IA en production avec métriques MLOps"
+      },
+      {
+        "id": "M3-2.4-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Les modèles IA sont-ils monitorés (drift, biais, performance) et re-entraînés selon des critères définis ?",
+        "proof": "Rapport de monitoring des modèles IA en production"
+      },
+      {
+        "id": "M3-2.4-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "L'organisation pratique-t-elle l'IA responsable (explicabilité, équité, conformité EU AI Act) ?",
+        "proof": "Rapport d'évaluation IA responsable (XAI, fairness metrics)"
+      }
+    ],
+    "kpiField": {
+      "label": "Nombre de modèles IA en production",
+      "unit": "nombre",
+      "formula": "Comptage des modèles ML/DL déployés en production",
+      "helpText": "Indiquez le nombre de modèles d'intelligence artificielle ou de machine learning actuellement déployés et utilisés en production"
+    },
+    "thresholds": {
+      "L1": 0,
+      "L2": 1,
+      "L3": 3,
+      "L4": 7,
+      "L5": 15
+    }
+  },
+  {
+    "id": "M3-2.5",
+    "modelType": "M3",
+    "subdimension": "API Economy et écosystème numérique ouvert",
+    "axis": 2,
+    "axisLabel": "Technologique",
+    "references": [
+      "OpenAPI 3.1",
+      "ISO/IEC 25010",
+      "EU Data Act"
+    ],
+    "definition": "Plateforme API managée permettant l'exposition sécurisée des services à des partenaires et développeurs externes",
+    "questions": [
+      {
+        "id": "M3-2.5-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Un portail API (API gateway + developer portal) est-il en place avec documentation OpenAPI ?",
+        "proof": "Portail API opérationnel avec catalogue APIs documentées"
+      },
+      {
+        "id": "M3-2.5-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Des APIs publiques ou partenaires sont-elles exposées et utilisées par des tiers ?",
+        "proof": "Rapport d'utilisation des APIs par partenaires externes"
+      },
+      {
+        "id": "M3-2.5-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "La performance, la sécurité et l'usage des APIs sont-ils mesurés en temps réel ?",
+        "proof": "Tableau de bord API analytics en temps réel"
+      },
+      {
+        "id": "M3-2.5-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "L'organisation participe-t-elle à des programmes Open Data ou Data Spaces sectoriels ?",
+        "proof": "Participation active à des initiatives Open Data ou Data Spaces"
+      }
+    ],
+    "kpiField": {
+      "label": "Nombre d'APIs exposées en production",
+      "unit": "nombre",
+      "formula": "Comptage des APIs publiques ou partenaires documentées et opérationnelles",
+      "helpText": "Indiquez le nombre d'APIs exposées en dehors de votre organisation (partenaires, développeurs, citoyens) via votre portail API"
+    },
+    "thresholds": {
+      "L1": 0,
+      "L2": 3,
+      "L3": 10,
+      "L4": 25,
+      "L5": 50
+    }
+  },
+  {
+    "id": "M3-2.6",
+    "modelType": "M3",
+    "subdimension": "Automatisation et RPA (Robotic Process Automation)",
+    "axis": 2,
+    "axisLabel": "Technologique",
+    "references": [
+      "IEEE 2755",
+      "Gartner Hyperautomation"
+    ],
+    "definition": "Automatisation des processus répétitifs via RPA, low-code et hyperautomation pour libérer la valeur humaine",
+    "questions": [
+      {
+        "id": "M3-2.6-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Un programme d'automatisation (RPA, low-code) avec roadmap et gouvernance est-il formalisé ?",
+        "proof": "Programme d'automatisation avec CoE RPA et roadmap"
+      },
+      {
+        "id": "M3-2.6-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Au moins 20 robots RPA ou automatisations low-code sont-ils en production ?",
+        "proof": "Inventaire des bots RPA et automatisations en production"
+      },
+      {
+        "id": "M3-2.6-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Les gains de productivité de l'automatisation sont-ils mesurés (FTEs économisés, erreurs réduites) ?",
+        "proof": "Rapport de ROI de l'automatisation (FTEs économisés, gains de qualité)"
+      },
+      {
+        "id": "M3-2.6-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "L'hyperautomation (RPA + IA + process mining) est-elle en cours d'adoption ?",
+        "proof": "Feuille de route hyperautomation avec process mining intégré"
+      }
+    ],
+    "kpiField": {
+      "label": "Équivalent temps plein (FTE) économisé par l'automatisation",
+      "unit": "FTE/an",
+      "formula": "Heures automatisées / heures de travail annuel d'un ETP",
+      "helpText": "Indiquez l'équivalent en temps plein (ETP) économisé grâce à l'automatisation des processus sur les 12 derniers mois"
+    },
+    "thresholds": {
+      "L1": 0,
+      "L2": 1,
+      "L3": 5,
+      "L4": 15,
+      "L5": 30
+    }
+  },
+  {
+    "id": "M3-2.7",
+    "modelType": "M3",
+    "subdimension": "IoT et informatique de terrain (Edge Computing)",
+    "axis": 2,
+    "axisLabel": "Technologique",
+    "references": [
+      "IEC 62443",
+      "IEEE 802.15.4",
+      "ETSI MEC"
+    ],
+    "definition": "Déploiement de capteurs IoT et d'Edge Computing pour la collecte de données terrain en temps réel",
+    "questions": [
+      {
+        "id": "M3-2.7-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Une stratégie IoT/Edge avec cas d'usage métier identifiés et architecture sécurisée est-elle définie ?",
+        "proof": "Stratégie IoT/Edge Computing documentée"
+      },
+      {
+        "id": "M3-2.7-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Des déploiements IoT (capteurs, actionneurs, passerelles) sont-ils opérationnels ?",
+        "proof": "Inventaire des déploiements IoT en production"
+      },
+      {
+        "id": "M3-2.7-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "La sécurité IoT (authentication, chiffrement, firmware updates) est-elle assurée ?",
+        "proof": "Rapport d'audit de sécurité IoT"
+      },
+      {
+        "id": "M3-2.7-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "Le traitement Edge (near-real-time) est-il utilisé pour réduire la latence et la bande passante ?",
+        "proof": "Architecture Edge Computing avec nœuds de traitement locaux"
+      }
+    ],
+    "kpiField": {
+      "label": "Nombre de capteurs IoT en production",
+      "unit": "nombre",
+      "formula": "Comptage des équipements IoT connectés et opérationnels",
+      "helpText": "Indiquez le nombre total de capteurs, actionneurs ou équipements IoT connectés et opérationnels dans votre organisation"
+    },
+    "thresholds": {
+      "L1": 0,
+      "L2": 10,
+      "L3": 50,
+      "L4": 200,
+      "L5": 1000
+    }
+  },
+  {
+    "id": "M3-2.8",
+    "modelType": "M3",
+    "subdimension": "Continuité avancée et résilience cyber",
+    "axis": 2,
+    "axisLabel": "Technologique",
+    "references": [
+      "ISO 22301:2019",
+      "NIST SP 800-184",
+      "ENISA"
+    ],
+    "definition": "Résilience cybernétique globale avec continuité testée, DR automatisé et cyber-résilience proactive",
+    "questions": [
+      {
+        "id": "M3-2.8-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Un programme de cyber-résilience (BC, DR, IR) intégré et testé régulièrement est-il en place ?",
+        "proof": "Programme de cyber-résilience avec calendrier de tests annuel"
+      },
+      {
+        "id": "M3-2.8-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Le DR automatisé (failover automatique) est-il opérationnel pour les systèmes critiques ?",
+        "proof": "Architecture DR automatisée avec preuves de basculement automatique"
+      },
+      {
+        "id": "M3-2.8-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Les tests de résilience (chaos engineering, red team) sont-ils pratiqués régulièrement ?",
+        "proof": "Rapport de chaos engineering ou jeux de guerre cyber"
+      },
+      {
+        "id": "M3-2.8-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "L'organisation participe-t-elle à des exercices de crise cyber intersectoriels ?",
+        "proof": "Participation à des exercices cyber intersectoriels (ANSSI, secteur...)"
+      }
+    ],
+    "kpiField": {
+      "label": "RTO effectif pour les systèmes critiques (heures)",
+      "unit": "heures",
+      "formula": "Temps réel de reprise lors des tests DRP / tests de résilience",
+      "helpText": "Indiquez le RTO (Recovery Time Objective) réellement atteint lors du dernier test de Plan de Reprise d'Activité pour les systèmes critiques"
+    },
+    "thresholds": {
+      "L1": 48,
+      "L2": 24,
+      "L3": 8,
+      "L4": 2,
+      "L5": 0.25
+    }
+  },
+  {
+    "id": "M3-2.9",
+    "modelType": "M3",
+    "subdimension": "CI/CD et ingénierie logicielle de pointe",
+    "axis": 2,
+    "axisLabel": "Technologique",
+    "references": [
+      "DORA 2023",
+      "CMMI V3.0",
+      "NIST SSDF"
+    ],
+    "definition": "Pipelines CI/CD complets, shift-left security (DevSecOps), tests automatisés et déploiements blue/green",
+    "questions": [
+      {
+        "id": "M3-2.9-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Des pipelines CI/CD avec security scanning intégré (SAST, DAST, SCA) sont-ils opérationnels ?",
+        "proof": "Pipelines CI/CD documentés avec étapes de sécurité"
+      },
+      {
+        "id": "M3-2.9-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Le taux de couverture de tests automatisés est-il supérieur à 80% pour le code critique ?",
+        "proof": "Rapport de couverture de tests automatisés"
+      },
+      {
+        "id": "M3-2.9-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Les métriques de qualité logicielle (code coverage, technical debt, bugs) sont-elles suivies ?",
+        "proof": "Tableau de bord qualité logicielle avec SonarQube ou équivalent"
+      },
+      {
+        "id": "M3-2.9-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "Les déploiements sont-ils entièrement automatisés (zero-touch deployment) avec rollback automatique ?",
+        "proof": "Rapport de déploiements automatisés avec statistiques de rollback"
+      }
+    ],
+    "kpiField": {
+      "label": "Taux de change failure rate (%)",
+      "unit": "%",
+      "formula": "(déploiements ayant causé un incident / déploiements totaux) × 100",
+      "helpText": "Indiquez le pourcentage de déploiements en production qui ont causé un incident ou nécessité un rollback (DORA metric)"
+    },
+    "thresholds": {
+      "L1": 30,
+      "L2": 20,
+      "L3": 10,
+      "L4": 5,
+      "L5": 1
+    }
+  },
+  {
+    "id": "M3-2.10",
+    "modelType": "M3",
+    "subdimension": "Expérience utilisateur (UX) et design centré sur l'humain",
+    "axis": 2,
+    "axisLabel": "Technologique",
+    "references": [
+      "ISO 9241-210",
+      "WCAG 2.2",
+      "Nielsen Norman"
+    ],
+    "definition": "Démarche UX Research systématique intégrée dans les processus de développement et d'amélioration des services numériques",
+    "questions": [
+      {
+        "id": "M3-2.10-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Une pratique UX Research (personas, parcours utilisateurs, tests utilisateurs) est-elle intégrée dans les projets ?",
+        "proof": "Méthodologie UX Research documentée et appliquée aux projets numériques"
+      },
+      {
+        "id": "M3-2.10-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Des tests utilisateurs sont-ils conduits avant chaque mise en production majeure ?",
+        "proof": "Rapports de tests utilisateurs systématiques"
+      },
+      {
+        "id": "M3-2.10-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Les métriques UX (task completion rate, error rate, SUS score) sont-elles mesurées ?",
+        "proof": "Tableau de bord métriques UX par service numérique"
+      },
+      {
+        "id": "M3-2.10-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "L'organisation pratique-t-elle le design thinking / service design pour co-créer avec les usagers ?",
+        "proof": "Rapport d'atelier design thinking ou service design avec usagers"
+      }
+    ],
+    "kpiField": {
+      "label": "Score SUS (System Usability Scale)",
+      "unit": "/100",
+      "formula": "Score SUS moyen sur les services numériques principaux",
+      "helpText": "Indiquez le score SUS (System Usability Scale) moyen obtenu lors des tests utilisateurs de vos services numériques principaux (sur 100)"
+    },
+    "thresholds": {
+      "L1": 40,
+      "L2": 55,
+      "L3": 68,
+      "L4": 80,
+      "L5": 90
+    }
+  },
+  {
+    "id": "M3-3.1",
+    "modelType": "M3",
+    "subdimension": "Organisation apprenante et knowledge management",
+    "axis": 3,
+    "axisLabel": "Culturel",
+    "references": [
+      "ISO 30401 Knowledge Management",
+      "CMMI V3.0 OPM"
+    ],
+    "definition": "Système de management des connaissances numériques avec apprentissage continu, communautés de pratiques et partage systématique",
+    "questions": [
+      {
+        "id": "M3-3.1-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Un système de Knowledge Management numérique est-il en place et utilisé par les équipes ?",
+        "proof": "Plateforme KM opérationnelle (wiki, base de connaissances) avec statistiques d'usage"
+      },
+      {
+        "id": "M3-3.1-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Des communautés de pratiques numériques actives (tech talks, guildes) sont-elles opérationnelles ?",
+        "proof": "Rapport d'activité des communautés de pratiques numériques"
+      },
+      {
+        "id": "M3-3.1-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "L'impact du KM sur la performance (réduction du time-to-competency, réutilisation) est-il mesuré ?",
+        "proof": "Rapport de mesure d'impact du Knowledge Management"
+      },
+      {
+        "id": "M3-3.1-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "L'IA est-elle utilisée pour enrichir et recommander des connaissances pertinentes ?",
+        "proof": "Système de recommandation IA intégré à la plateforme KM"
+      }
+    ],
+    "kpiField": {
+      "label": "Taux d'utilisation de la plateforme Knowledge Management",
+      "unit": "%",
+      "formula": "(utilisateurs actifs KM / employés total) × 100",
+      "helpText": "Indiquez le pourcentage d'employés qui utilisent activement (au moins une fois par mois) la plateforme de Knowledge Management"
+    },
+    "thresholds": {
+      "L1": 10,
+      "L2": 25,
+      "L3": 50,
+      "L4": 75,
+      "L5": 90
+    }
+  },
+  {
+    "id": "M3-3.2",
+    "modelType": "M3",
+    "subdimension": "Leadership numérique et transformation culturelle",
+    "axis": 3,
+    "axisLabel": "Culturel",
+    "references": [
+      "PROSCI ADKAR",
+      "McKinsey Digital Quotient",
+      "Harvard Digital Leadership"
+    ],
+    "definition": "Développement du leadership numérique à tous les niveaux hiérarchiques pour ancrer la transformation digitale",
+    "questions": [
+      {
+        "id": "M3-3.2-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Un programme de développement du leadership numérique pour les managers est-il formalisé ?",
+        "proof": "Programme de digital leadership avec parcours individualisé par niveau"
+      },
+      {
+        "id": "M3-3.2-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Plus de 80% des managers ont-ils suivi un parcours de leadership numérique ?",
+        "proof": "Bilan de réalisation du programme digital leadership"
+      },
+      {
+        "id": "M3-3.2-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Le Digital Quotient (DQ) ou indicateur équivalent des leaders est-il mesuré et suivi ?",
+        "proof": "Évaluation du Digital Quotient par niveau de management"
+      },
+      {
+        "id": "M3-3.2-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "Les décisions culturelles et RH intègrent-elles systématiquement une dimension numérique ?",
+        "proof": "Critères numériques dans les évaluations et promotions des leaders"
+      }
+    ],
+    "kpiField": {
+      "label": "Score de maturité du leadership numérique (/5)",
+      "unit": "/5",
+      "formula": "Score moyen d'évaluation digital leadership par niveau management",
+      "helpText": "Indiquez le score moyen de maturité numérique des managers évalué lors des programmes de digital leadership (sur 5)"
+    },
+    "thresholds": {
+      "L1": 1.5,
+      "L2": 2.5,
+      "L3": 3.2,
+      "L4": 4,
+      "L5": 4.7
+    }
+  },
+  {
+    "id": "M3-3.3",
+    "modelType": "M3",
+    "subdimension": "Co-création et open innovation avec l'écosystème",
+    "axis": 3,
+    "axisLabel": "Culturel",
+    "references": [
+      "ISO 56002 Innovation",
+      "Henry Chesbrough Open Innovation"
+    ],
+    "definition": "Collaboration active avec startups, universités, labs et citoyens pour co-créer des solutions numériques innovantes",
+    "questions": [
+      {
+        "id": "M3-3.3-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Un programme d'open innovation (hackathons, startup programs, living labs) est-il formalisé ?",
+        "proof": "Programme d'open innovation avec partenaires et calendrier"
+      },
+      {
+        "id": "M3-3.3-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Au moins 2 initiatives de co-création externes ont-elles abouti à des prototypes validés cette année ?",
+        "proof": "Rapport des initiatives d'open innovation avec livrables"
+      },
+      {
+        "id": "M3-3.3-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Le taux de transformation des PoC d'open innovation en solutions déployées est-il mesuré ?",
+        "proof": "Rapport de transformation PoC → production (open innovation)"
+      },
+      {
+        "id": "M3-3.3-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "L'organisation contribue-t-elle à des projets open source ou standards numériques sectoriels ?",
+        "proof": "Contributions à des projets open source ou groupes de standardisation"
+      }
+    ],
+    "kpiField": {
+      "label": "Nombre de PoC d'open innovation transformés en production",
+      "unit": "nombre/an",
+      "formula": "Comptage des PoC open innovation déployés en production",
+      "helpText": "Indiquez le nombre de prototypes issus de programmes d'open innovation (hackathons, startups...) qui ont été déployés en production cette année"
+    },
+    "thresholds": {
+      "L1": 0,
+      "L2": 1,
+      "L3": 2,
+      "L4": 4,
+      "L5": 8
+    }
+  },
+  {
+    "id": "M3-3.4",
+    "modelType": "M3",
+    "subdimension": "Citoyenneté numérique et éthique IA",
+    "axis": 3,
+    "axisLabel": "Culturel",
+    "references": [
+      "EU AI Act",
+      "IEEE Ethically Aligned Design",
+      "OCDE principes IA"
+    ],
+    "definition": "Engagement de l'organisation dans la promotion d'un usage éthique, responsable et inclusif du numérique",
+    "questions": [
+      {
+        "id": "M3-3.4-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Une charte éthique du numérique et de l'IA est-elle formalisée et publiée ?",
+        "proof": "Charte éthique numérique/IA publiée et accessible"
+      },
+      {
+        "id": "M3-3.4-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Les projets numériques font-ils l'objet d'une évaluation d'impact éthique avant déploiement ?",
+        "proof": "Processus d'évaluation d'impact éthique (ETICA ou équivalent) appliqué"
+      },
+      {
+        "id": "M3-3.4-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Des audits d'éthique AI et de biais algorithmiques sont-ils réalisés sur les modèles en production ?",
+        "proof": "Rapport d'audit éthique AI avec métriques de fairness"
+      },
+      {
+        "id": "M3-3.4-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "L'organisation participe-t-elle à des initiatives de régulation et normalisation AI/numérique ?",
+        "proof": "Participation à des groupes de travail éthique AI ou normalisation"
+      }
+    ],
+    "kpiField": {
+      "label": "Taux de projets IA soumis à évaluation éthique",
+      "unit": "%",
+      "formula": "(projets IA évalués éthiquement / projets IA lancés) × 100",
+      "helpText": "Indiquez le pourcentage des projets IA/ML lancés qui ont fait l'objet d'une évaluation d'impact éthique documentée avant déploiement"
+    },
+    "thresholds": {
+      "L1": 0,
+      "L2": 20,
+      "L3": 50,
+      "L4": 80,
+      "L5": 100
+    }
+  },
+  {
+    "id": "M3-3.5",
+    "modelType": "M3",
+    "subdimension": "Marque employeur numérique et attractivité des talents",
+    "axis": 3,
+    "axisLabel": "Culturel",
+    "references": [
+      "LinkedIn Talent Trends",
+      "Gartner Employer Branding"
+    ],
+    "definition": "Positionnement de l'organisation comme employeur attractif pour les talents numériques via une marque employeur digitale forte",
+    "questions": [
+      {
+        "id": "M3-3.5-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Une stratégie de marque employeur numérique ciblant les talents tech est-elle formalisée ?",
+        "proof": "Stratégie marque employeur numérique avec canaux et messages définis"
+      },
+      {
+        "id": "M3-3.5-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Des programmes d'attractivité tech (certifications, remote work, innovation time) sont-ils déployés ?",
+        "proof": "Description des programmes d'attractivité tech avec participation mesurée"
+      },
+      {
+        "id": "M3-3.5-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "L'attractivité numérique de l'organisation est-elle mesurée (candidatures, scores Glassdoor) ?",
+        "proof": "Rapport de suivi de l'attractivité marque employeur numérique"
+      },
+      {
+        "id": "M3-3.5-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "Le taux de rétention des talents numériques est-il supérieur à la moyenne du marché ?",
+        "proof": "Taux de turnover des profils numériques vs benchmark sectoriel"
+      }
+    ],
+    "kpiField": {
+      "label": "Taux de rétention des talents numériques",
+      "unit": "%",
+      "formula": "(talents numériques présents fin d'année / présents début d'année) × 100",
+      "helpText": "Indiquez le taux de rétention annuel des collaborateurs occupant des postes numériques (développeurs, data scientists, IT...)"
+    },
+    "thresholds": {
+      "L1": 60,
+      "L2": 72,
+      "L3": 82,
+      "L4": 90,
+      "L5": 95
+    }
+  },
+  {
+    "id": "M3-3.6",
+    "modelType": "M3",
+    "subdimension": "Impact et responsabilité sociale du numérique",
+    "axis": 3,
+    "axisLabel": "Culturel",
+    "references": [
+      "GRI Standards",
+      "ISO 26000",
+      "UN SDGs"
+    ],
+    "definition": "Mesure et amélioration de l'impact social et environnemental du numérique sur les parties prenantes et la société",
+    "questions": [
+      {
+        "id": "M3-3.6-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Un programme RSE numérique avec indicateurs d'impact social et environnemental est-il formalisé ?",
+        "proof": "Programme RSE numérique avec indicateurs ESG définis"
+      },
+      {
+        "id": "M3-3.6-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Des initiatives numériques à impact social (inclusion, éducation, emploi) sont-elles menées ?",
+        "proof": "Rapport des initiatives numériques à impact social avec résultats mesurés"
+      },
+      {
+        "id": "M3-3.6-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "L'impact social et environnemental du numérique est-il mesuré et reporté (rapport RSE) ?",
+        "proof": "Rapport RSE numérique avec indicateurs ESG mesurés"
+      },
+      {
+        "id": "M3-3.6-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "L'organisation s'engage-t-elle dans des coalitions sectorielles pour un numérique inclusif et durable ?",
+        "proof": "Adhésion à des coalitions ou chartes pour un numérique responsable"
+      }
+    ],
+    "kpiField": {
+      "label": "Score d'impact social du numérique (/10)",
+      "unit": "/10",
+      "formula": "Évaluation composite de l'impact social numérique",
+      "helpText": "Indiquez le score d'impact social numérique évalué selon votre référentiel RSE (inclusion, formation, accès, environnement) sur 10"
+    },
+    "thresholds": {
+      "L1": 2,
+      "L2": 4,
+      "L3": 6,
+      "L4": 8,
+      "L5": 9.5
+    }
+  },
+  {
+    "id": "M3-4.1",
+    "modelType": "M3",
+    "subdimension": "Excellence des services numériques (CX avancé)",
+    "axis": 1,
+    "axisLabel": "Organisationnel",
+    "references": [
+      "ISO 9241",
+      "Gartner CX",
+      "NPS 3.0"
+    ],
+    "definition": "Expérience citoyenne/client numérique de classe mondiale avec personnalisation, omnicanalité et proactivité",
+    "questions": [
+      {
+        "id": "M3-4.1-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Une stratégie CX numérique omnicanale avec personnalisation IA est-elle définie ?",
+        "proof": "Stratégie CX numérique omnicanale validée"
+      },
+      {
+        "id": "M3-4.1-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Les services numériques personnalisent-ils l'expérience selon le profil et l'historique de l'usager ?",
+        "proof": "Rapport de déploiement de la personnalisation par l'IA"
+      },
+      {
+        "id": "M3-4.1-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Le NPS et le CES (Customer Effort Score) numériques sont-ils mesurés en temps réel ?",
+        "proof": "Tableau de bord CX en temps réel avec NPS et CES"
+      },
+      {
+        "id": "M3-4.1-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "L'organisation anticipe-t-elle les besoins usagers via analytics prédictifs ?",
+        "proof": "Modèles prédictifs de comportement usager opérationnels"
+      }
+    ],
+    "kpiField": {
+      "label": "NPS numérique (Net Promoter Score)",
+      "unit": "points (-100 à +100)",
+      "formula": "% Promoteurs - % Détracteurs",
+      "helpText": "Indiquez le NPS (Net Promoter Score) mesuré pour vos services numériques sur les 12 derniers mois (entre -100 et +100)"
+    },
+    "thresholds": {
+      "L1": -20,
+      "L2": 10,
+      "L3": 30,
+      "L4": 50,
+      "L5": 70
+    }
+  },
+  {
+    "id": "M3-4.2",
+    "modelType": "M3",
+    "subdimension": "Jumeaux numériques et simulation",
+    "axis": 2,
+    "axisLabel": "Technologique",
+    "references": [
+      "ISO 23247",
+      "IEC 62832 Digital Twin",
+      "Gartner"
+    ],
+    "definition": "Création et exploitation de jumeaux numériques pour la simulation, l'optimisation et la prise de décision",
+    "questions": [
+      {
+        "id": "M3-4.2-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Une stratégie de jumeaux numériques avec cas d'usage prioritaires est-elle définie ?",
+        "proof": "Stratégie Digital Twins avec roadmap et business case"
+      },
+      {
+        "id": "M3-4.2-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Au moins un jumeau numérique opérationnel est-il utilisé pour la prise de décision ?",
+        "proof": "Documentation du jumeau numérique en production avec KPIs d'usage"
+      },
+      {
+        "id": "M3-4.2-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "La précision et la valeur apportée par le jumeau numérique sont-elles mesurées ?",
+        "proof": "Rapport de performance du jumeau numérique (précision, ROI)"
+      },
+      {
+        "id": "M3-4.2-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "Les jumeaux numériques intègrent-ils l'IA pour des capacités prédictives et prescriptives ?",
+        "proof": "Jumeau numérique avec IA prédictive/prescriptive opérationnelle"
+      }
+    ],
+    "kpiField": {
+      "label": "Nombre de jumeaux numériques opérationnels",
+      "unit": "nombre",
+      "formula": "Comptage des Digital Twins en usage opérationnel",
+      "helpText": "Indiquez le nombre de jumeaux numériques (digital twins) actuellement opérationnels et utilisés pour la prise de décision"
+    },
+    "thresholds": {
+      "L1": 0,
+      "L2": 1,
+      "L3": 3,
+      "L4": 7,
+      "L5": 15
+    }
+  },
+  {
+    "id": "M3-4.3",
+    "modelType": "M3",
+    "subdimension": "Blockchain et traçabilité numérique",
+    "axis": 2,
+    "axisLabel": "Technologique",
+    "references": [
+      "ISO 22739 Blockchain",
+      "W3C DID",
+      "EU EBSI"
+    ],
+    "definition": "Utilisation de la blockchain pour la traçabilité, la certification et la confiance numérique dans les processus critiques",
+    "questions": [
+      {
+        "id": "M3-4.3-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Des cas d'usage blockchain pertinents (certification, traçabilité, identité) sont-ils identifiés et priorisés ?",
+        "proof": "Étude de cas d'usage blockchain avec analyse coût-bénéfice"
+      },
+      {
+        "id": "M3-4.3-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Au moins un cas d'usage blockchain est-il déployé en production ?",
+        "proof": "Documentation du déploiement blockchain en production"
+      },
+      {
+        "id": "M3-4.3-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "La valeur apportée par la blockchain (réduction de fraude, confiance, efficience) est-elle mesurée ?",
+        "proof": "Rapport de ROI et d'impact du déploiement blockchain"
+      },
+      {
+        "id": "M3-4.3-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "L'organisation participe-t-elle à des consortiums blockchain sectoriels ou nationaux ?",
+        "proof": "Participation active à des consortiums blockchain sectoriels"
+      }
+    ],
+    "kpiField": {
+      "label": "Volume de transactions blockchain certifiées (/mois)",
+      "unit": "transactions/mois",
+      "formula": "Comptage des transactions enregistrées sur la blockchain",
+      "helpText": "Indiquez le nombre de transactions (documents, certificats, échanges) enregistrées sur la blockchain par mois"
+    },
+    "thresholds": {
+      "L1": 0,
+      "L2": 100,
+      "L3": 1000,
+      "L4": 10000,
+      "L5": 100000
+    }
+  },
+  {
+    "id": "M3-5.1",
+    "modelType": "M3",
+    "subdimension": "Sobriété numérique et efficacité énergétique IT",
+    "axis": 2,
+    "axisLabel": "Technologique",
+    "references": [
+      "GRI 302",
+      "Green Software Foundation",
+      "ADEME Sobriété Numérique"
+    ],
+    "definition": "Mesure et optimisation de la consommation énergétique et des ressources numériques (PUE, WUE, e-waste)",
+    "questions": [
+      {
+        "id": "M3-5.1-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Un programme de sobriété numérique avec indicateurs PUE/WUE et objectifs de réduction est-il défini ?",
+        "proof": "Programme sobriété numérique avec KPIs environnementaux cibles"
+      },
+      {
+        "id": "M3-5.1-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Des actions de réduction de l'empreinte énergétique IT sont-elles mises en œuvre (virtualisation, cloud, matériel éco-conçu) ?",
+        "proof": "Rapport des actions sobriété numérique avec impact mesuré"
+      },
+      {
+        "id": "M3-5.1-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "L'empreinte carbone et l'efficacité énergétique IT sont-elles mesurées et publiées ?",
+        "proof": "Rapport annuel empreinte carbone IT publié"
+      },
+      {
+        "id": "M3-5.1-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "L'organisation vise-t-elle 100% d'énergie renouvelable pour son SI ?",
+        "proof": "Contrat d'approvisionnement en énergie renouvelable ou RE100"
+      }
+    ],
+    "kpiField": {
+      "label": "PUE (Power Usage Effectiveness) du datacenter",
+      "unit": "ratio",
+      "formula": "Énergie totale datacenter / Énergie IT seule",
+      "helpText": "Indiquez le PUE (Power Usage Effectiveness) moyen de votre datacenter principal (1.0 = parfait, <1.5 = efficace, >2 = inefficace)"
+    },
+    "thresholds": {
+      "L1": 2.5,
+      "L2": 2,
+      "L3": 1.6,
+      "L4": 1.3,
+      "L5": 1.1
+    }
+  },
+  {
+    "id": "M3-5.2",
+    "modelType": "M3",
+    "subdimension": "Quantum computing et technologies émergentes",
+    "axis": 2,
+    "axisLabel": "Technologique",
+    "references": [
+      "NIST Post-Quantum",
+      "IBM Quantum",
+      "EU Quantum Flagship"
+    ],
+    "definition": "Préparation et expérimentation avec les technologies quantiques et autres technologies émergentes (edge AI, 6G)",
+    "questions": [
+      {
+        "id": "M3-5.2-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Une veille technologique structurée sur les technologies émergentes (quantum, 6G, edge AI) est-elle en place ?",
+        "proof": "Rapport de veille technologique émergente avec évaluation d'impact"
+      },
+      {
+        "id": "M3-5.2-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Des expérimentations avec des technologies émergentes (quantum computing, edge AI) sont-elles menées ?",
+        "proof": "Rapport d'expérimentation technologies émergentes"
+      },
+      {
+        "id": "M3-5.2-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "La préparation post-quantum (crypto-agilité) est-elle évaluée et planifiée ?",
+        "proof": "Rapport d'évaluation post-quantum cryptography readiness"
+      },
+      {
+        "id": "M3-5.2-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "L'organisation participe-t-elle à des consortiums de R&D sur les technologies émergentes ?",
+        "proof": "Participation à des programmes R&D sur les technologies émergentes"
+      }
+    ],
+    "kpiField": {
+      "label": "Nombre de PoC technologies émergentes menés par an",
+      "unit": "nombre/an",
+      "formula": "Comptage des expérimentations technologies émergentes réalisées",
+      "helpText": "Indiquez le nombre de Preuves de Concept (PoC) menées sur des technologies émergentes (quantum, edge AI, 6G...) au cours des 12 derniers mois"
+    },
+    "thresholds": {
+      "L1": 0,
+      "L2": 1,
+      "L3": 2,
+      "L4": 4,
+      "L5": 8
+    }
+  },
+  {
+    "id": "M3-5.3",
+    "modelType": "M3",
+    "subdimension": "Gouvernance des données personnelles et privacy by design",
+    "axis": 1,
+    "axisLabel": "Organisationnel",
+    "references": [
+      "RGPD",
+      "ISO 27701",
+      "Privacy by Design (Cavoukian)"
+    ],
+    "definition": "Privacy by design systématique, DPO opérationnel, ROPA à jour et exercice des droits des personnes",
+    "questions": [
+      {
+        "id": "M3-5.3-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Le Privacy by Design est-il systématiquement appliqué dans tous les projets numériques ?",
+        "proof": "Procédure Privacy by Design intégrée dans la méthode projet IT"
+      },
+      {
+        "id": "M3-5.3-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Un ROPA complet, à jour, et les AIPD pour les traitements à risque sont-ils maintenus ?",
+        "proof": "ROPA actualisé trimestriellement et AIPDs pour traitements à risque"
+      },
+      {
+        "id": "M3-5.3-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Le délai de réponse aux demandes d'exercice de droits est-il inférieur au délai légal ?",
+        "proof": "Rapport de traitement des demandes d'exercice de droits"
+      },
+      {
+        "id": "M3-5.3-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "L'organisation anticipe-t-elle les évolutions réglementaires (AI Act, Data Act) pour adapter sa gouvernance ?",
+        "proof": "Plan d'adaptation réglementaire RGPD/AI Act/Data Act"
+      }
+    ],
+    "kpiField": {
+      "label": "Taux de demandes d'exercice de droits traitées dans le délai légal",
+      "unit": "%",
+      "formula": "(demandes traitées < 30j / demandes reçues) × 100",
+      "helpText": "Indiquez le pourcentage de demandes d'exercice de droits RGPD (accès, effacement, rectification...) traitées dans le délai légal d'un mois"
+    },
+    "thresholds": {
+      "L1": 50,
+      "L2": 70,
+      "L3": 85,
+      "L4": 95,
+      "L5": 100
+    }
+  },
+  {
+    "id": "M3-5.4",
+    "modelType": "M3",
+    "subdimension": "Performance numérique et benchmarking sectoriel",
+    "axis": 1,
+    "axisLabel": "Organisationnel",
+    "references": [
+      "Gartner IT Scorecard",
+      "COBIT 2019 MEA04",
+      "ISO 38500"
+    ],
+    "definition": "Évaluation systématique de la performance numérique par rapport aux meilleurs de la catégorie (best-in-class)",
+    "questions": [
+      {
+        "id": "M3-5.4-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Un programme de benchmarking sectoriel de la performance numérique est-il en place ?",
+        "proof": "Rapport de benchmarking numérique sectoriel"
+      },
+      {
+        "id": "M3-5.4-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Les KPIs numériques sont-ils comparés aux meilleurs de la catégorie (best-in-class) ?",
+        "proof": "Tableau de bord comparatif KPIs numériques vs best-in-class"
+      },
+      {
+        "id": "M3-5.4-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Des plans d'action pour atteindre le niveau best-in-class sont-ils définis et exécutés ?",
+        "proof": "Plans d'action benchmarking avec jalons de rattrapage"
+      },
+      {
+        "id": "M3-5.4-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "L'organisation contribue-t-elle à élever les standards sectoriels du numérique (publications, conférences) ?",
+        "proof": "Publications, conférences ou contributions aux standards sectoriels numériques"
+      }
+    ],
+    "kpiField": {
+      "label": "Percentile de performance numérique sectoriel",
+      "unit": "percentile",
+      "formula": "Rang de l'organisation dans le benchmark sectoriel numérique",
+      "helpText": "Indiquez le percentile de votre organisation dans le benchmark sectoriel de maturité numérique (ex: 80e percentile = meilleure que 80% des organisations du secteur)"
+    },
+    "thresholds": {
+      "L1": 10,
+      "L2": 30,
+      "L3": 60,
+      "L4": 80,
+      "L5": 95
+    }
+  },
+  {
+    "id": "M3-5.5",
+    "modelType": "M3",
+    "subdimension": "Transformation numérique des territoires et des chaînes de valeur",
+    "axis": 1,
+    "axisLabel": "Organisationnel",
+    "references": [
+      "UN e-Government",
+      "OCDE Smart Cities",
+      "EU Digital Compass"
+    ],
+    "definition": "Rôle moteur dans la transformation numérique de l'écosystème territorial ou sectoriel (partenaires, fournisseurs, usagers)",
+    "questions": [
+      {
+        "id": "M3-5.5-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "L'organisation joue-t-elle un rôle de hub numérique pour son territoire ou sa chaîne de valeur ?",
+        "proof": "Programme de hub numérique ou plateforme de partage avec l'écosystème"
+      },
+      {
+        "id": "M3-5.5-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Des services numériques partagés (plateformes communes) sont-ils opérationnels avec des partenaires ?",
+        "proof": "Rapport des services numériques partagés avec partenaires et usages"
+      },
+      {
+        "id": "M3-5.5-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "L'impact de l'organisation sur la maturité numérique de son écosystème est-il mesuré ?",
+        "proof": "Évaluation de l'impact sur la maturité numérique de l'écosystème"
+      },
+      {
+        "id": "M3-5.5-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "L'organisation co-pilote-t-elle des projets de transformation numérique territoriale ou sectorielle ?",
+        "proof": "Co-pilotage de projets numériques territoriaux ou sectoriels avec résultats mesurés"
+      }
+    ],
+    "kpiField": {
+      "label": "Nombre de partenaires actifs sur la plateforme numérique partagée",
+      "unit": "nombre",
+      "formula": "Comptage des organisations partenaires actives sur la plateforme",
+      "helpText": "Indiquez le nombre d'organisations partenaires (collectivités, entreprises, associations) qui utilisent activement la plateforme numérique partagée de votre organisation"
+    },
+    "thresholds": {
+      "L1": 0,
+      "L2": 2,
+      "L3": 5,
+      "L4": 15,
+      "L5": 30
+    }
+  },
+  {
+    "id": "M3-6.1",
+    "modelType": "M3",
+    "subdimension": "Plateforme de collaboration universelle",
+    "axis": 3,
+    "axisLabel": "Culturel",
+    "references": [
+      "Microsoft Work Trend Index",
+      "Gartner Digital Workplace"
+    ],
+    "definition": "Environnement de travail numérique unifié, intelligent et personnalisé permettant la collaboration synchrone et asynchrone à l'échelle",
+    "questions": [
+      {
+        "id": "M3-6.1-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Un Digital Workplace intégré (intranet social, collaboration, productivité) est-il défini et déployé ?",
+        "proof": "Stratégie Digital Workplace avec plateforme unifiée opérationnelle"
+      },
+      {
+        "id": "M3-6.1-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Plus de 90% des agents utilisent la plateforme de collaboration unifiée quotidiennement ?",
+        "proof": "Rapport d'usage Digital Workplace avec métriques d'adoption"
+      },
+      {
+        "id": "M3-6.1-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "L'Employee Experience Score (EXS) numérique est-il mesuré et suivi ?",
+        "proof": "Rapport Employee Experience Score numérique"
+      },
+      {
+        "id": "M3-6.1-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "L'IA augmente-t-elle la productivité individuelle (Copilot, assistants IA) dans la plateforme ?",
+        "proof": "Rapport d'adoption des IA assistants dans le Digital Workplace"
+      }
+    ],
+    "kpiField": {
+      "label": "Score Employee Digital Experience (EXS) (/10)",
+      "unit": "/10",
+      "formula": "Score composite expérience numérique agent",
+      "helpText": "Indiquez le score d'expérience numérique des agents mesuré via votre programme Digital Workplace (sur 10)"
+    },
+    "thresholds": {
+      "L1": 3,
+      "L2": 5,
+      "L3": 6.5,
+      "L4": 8,
+      "L5": 9.2
+    }
+  },
+  {
+    "id": "M3-6.2",
+    "modelType": "M3",
+    "subdimension": "Gestion de la connaissance augmentée par l'IA",
+    "axis": 3,
+    "axisLabel": "Culturel",
+    "references": [
+      "ISO 30401",
+      "Gartner AI in KM"
+    ],
+    "definition": "Exploitation de l'IA générative et des LLMs pour démocratiser l'accès à la connaissance organisationnelle",
+    "questions": [
+      {
+        "id": "M3-6.2-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Une stratégie d'IA générative appliquée à la gestion des connaissances est-elle définie ?",
+        "proof": "Stratégie GenAI for KM avec cas d'usage documentés"
+      },
+      {
+        "id": "M3-6.2-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Un assistant IA (basé sur LLM) accédant à la base de connaissances est-il déployé ?",
+        "proof": "Assistant IA knowledge opérationnel avec statistiques d'usage"
+      },
+      {
+        "id": "M3-6.2-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "La qualité des réponses IA (précision, hallucinations) est-elle évaluée systématiquement ?",
+        "proof": "Rapport d'évaluation qualité des réponses IA (hallucination rate, RAGAS)"
+      },
+      {
+        "id": "M3-6.2-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "Le RAG (Retrieval-Augmented Generation) est-il optimisé en continu pour améliorer la précision ?",
+        "proof": "Programme d'amélioration continue RAG avec benchmarks"
+      }
+    ],
+    "kpiField": {
+      "label": "Taux de résolution de requêtes via l'assistant IA (%)",
+      "unit": "%",
+      "formula": "(requêtes résolues par l'IA sans escalade humaine / requêtes totales) × 100",
+      "helpText": "Indiquez le taux de questions traitées et résolues directement par l'assistant IA sans intervention humaine"
+    },
+    "thresholds": {
+      "L1": 5,
+      "L2": 20,
+      "L3": 45,
+      "L4": 65,
+      "L5": 85
+    }
+  },
+  {
+    "id": "M3-6.3",
+    "modelType": "M3",
+    "subdimension": "Programme d'ambassadeurs numériques",
+    "axis": 3,
+    "axisLabel": "Culturel",
+    "references": [
+      "PROSCI ADKAR",
+      "Gartner Digital Culture"
+    ],
+    "definition": "Réseau d'ambassadeurs numériques formés pour diffuser la culture digitale et accompagner leurs pairs dans la transformation",
+    "questions": [
+      {
+        "id": "M3-6.3-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Un programme d'ambassadeurs numériques avec rôles, formation et animation est-il formalisé ?",
+        "proof": "Programme ambassadeurs numériques documenté avec charte de rôle"
+      },
+      {
+        "id": "M3-6.3-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Au moins 5% des effectifs sont-ils engagés comme ambassadeurs numériques actifs ?",
+        "proof": "Registre des ambassadeurs numériques avec activités réalisées"
+      },
+      {
+        "id": "M3-6.3-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "L'impact des ambassadeurs sur l'adoption numérique est-il mesuré ?",
+        "proof": "Rapport d'impact du programme ambassadeurs numériques"
+      },
+      {
+        "id": "M3-6.3-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "Le programme ambassadeurs est-il pérennisé et étendu selon les résultats ?",
+        "proof": "Plan d'extension et de renouvellement du programme ambassadeurs"
+      }
+    ],
+    "kpiField": {
+      "label": "Proportion d'ambassadeurs numériques dans les effectifs (%)",
+      "unit": "%",
+      "formula": "(ambassadeurs numériques actifs / effectif total) × 100",
+      "helpText": "Indiquez le pourcentage des collaborateurs ayant un rôle actif d'ambassadeur numérique (formation, soutien, évangélisation)"
+    },
+    "thresholds": {
+      "L1": 0.5,
+      "L2": 2,
+      "L3": 5,
+      "L4": 10,
+      "L5": 20
+    }
+  },
+  {
+    "id": "M3-7.1",
+    "modelType": "M3",
+    "subdimension": "Identité numérique et IAM avancé",
+    "axis": 2,
+    "axisLabel": "Technologique",
+    "references": [
+      "NIST SP 800-63",
+      "ISO 29115",
+      "FIDO2"
+    ],
+    "definition": "Gestion des identités et accès (IAM) unifiée avec SSO, MFA adaptatif, PAM et cycle de vie des identités automatisé",
+    "questions": [
+      {
+        "id": "M3-7.1-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Une solution IAM unifiée (SSO, MFA adaptatif, PAM) est-elle déployée sur l'ensemble du SI ?",
+        "proof": "Architecture IAM documentée avec couverture du SI"
+      },
+      {
+        "id": "M3-7.1-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Le cycle de vie des identités (provisioning, revue, révocation) est-il entièrement automatisé ?",
+        "proof": "Rapport d'automatisation du cycle de vie des identités (IGA)"
+      },
+      {
+        "id": "M3-7.1-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Des revues d'accès périodiques (access certification) sont-elles réalisées semestriellement ?",
+        "proof": "Rapport de campagne de recertification des accès"
+      },
+      {
+        "id": "M3-7.1-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "L'authentification passwordless (FIDO2, biométrie) est-elle en cours d'adoption ?",
+        "proof": "Feuille de route passwordless avec pilotes opérationnels"
+      }
+    ],
+    "kpiField": {
+      "label": "Taux de comptes orphelins ou non conformes (%)",
+      "unit": "%",
+      "formula": "(comptes non conformes détectés / comptes totaux) × 100",
+      "helpText": "Indiquez le pourcentage de comptes informatiques orphelins, non révoqués ou non conformes à la politique d'accès détectés lors de la dernière revue"
+    },
+    "thresholds": {
+      "L1": 30,
+      "L2": 15,
+      "L3": 7,
+      "L4": 2,
+      "L5": 0.5
+    }
+  },
+  {
+    "id": "M3-7.2",
+    "modelType": "M3",
+    "subdimension": "Observabilité et AIOps",
+    "axis": 2,
+    "axisLabel": "Technologique",
+    "references": [
+      "DORA Metrics",
+      "Gartner AIOps",
+      "OpenTelemetry"
+    ],
+    "definition": "Plateforme d'observabilité unifiée (logs, métriques, traces) avec IA pour détecter et résoudre les incidents proactivement",
+    "questions": [
+      {
+        "id": "M3-7.2-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Une plateforme d'observabilité unifiée (métriques, logs, traces distribuées) est-elle déployée ?",
+        "proof": "Plateforme d'observabilité opérationnelle (OpenTelemetry, Datadog, etc.)"
+      },
+      {
+        "id": "M3-7.2-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "L'AIOps (détection d'anomalies, corrélation d'alertes par IA) est-il opérationnel ?",
+        "proof": "Rapport d'utilisation AIOps avec réduction du volume d'alertes"
+      },
+      {
+        "id": "M3-7.2-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Le taux de détection proactive des incidents (avant impact utilisateur) est-il mesuré ?",
+        "proof": "KPI de détection proactive vs réactive des incidents"
+      },
+      {
+        "id": "M3-7.2-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "L'auto-remédiation (self-healing) est-elle pratiquée pour les incidents connus ?",
+        "proof": "Runbooks d'auto-remédiation déployés avec statistiques d'activation"
+      }
+    ],
+    "kpiField": {
+      "label": "Taux d'incidents détectés proactivement avant impact (%)",
+      "unit": "%",
+      "formula": "(incidents détectés avant impact utilisateur / incidents totaux) × 100",
+      "helpText": "Indiquez le pourcentage d'incidents informatiques détectés et traités avant qu'ils n'aient un impact sur les utilisateurs finaux"
+    },
+    "thresholds": {
+      "L1": 10,
+      "L2": 25,
+      "L3": 50,
+      "L4": 70,
+      "L5": 88
+    }
+  },
+  {
+    "id": "M3-7.3",
+    "modelType": "M3",
+    "subdimension": "Micro-services et architecture événementielle",
+    "axis": 2,
+    "axisLabel": "Technologique",
+    "references": [
+      "CNCF Cloud Native",
+      "AsyncAPI",
+      "Martin Fowler Microservices"
+    ],
+    "definition": "Architecture micro-services avec communication événementielle, découplage et résilience pour une agilité maximale",
+    "questions": [
+      {
+        "id": "M3-7.3-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Une stratégie de décomposition en micro-services avec domain-driven design est-elle formalisée ?",
+        "proof": "Architecture micro-services avec domain boundaries documentés"
+      },
+      {
+        "id": "M3-7.3-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Au moins 40% des applications critiques sont-elles décomposées en micro-services autonomes ?",
+        "proof": "Cartographie des micro-services en production"
+      },
+      {
+        "id": "M3-7.3-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "La santé et la performance de chaque micro-service sont-elles monitorées indépendamment ?",
+        "proof": "Tableau de bord de santé des micro-services avec SLOs individuels"
+      },
+      {
+        "id": "M3-7.3-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "L'architecture évolue-t-elle vers event-driven (Kafka, event sourcing, CQRS) ?",
+        "proof": "Adoption event-driven architecture avec broker événementiel en production"
+      }
+    ],
+    "kpiField": {
+      "label": "Taux d'applications décomposées en micro-services (%)",
+      "unit": "%",
+      "formula": "(applications en micro-services / applications critiques totales) × 100",
+      "helpText": "Indiquez le pourcentage des applications critiques décomposées en micro-services autonomes et déployables indépendamment"
+    },
+    "thresholds": {
+      "L1": 5,
+      "L2": 15,
+      "L3": 40,
+      "L4": 65,
+      "L5": 85
+    }
+  },
+  {
+    "id": "M3-7.4",
+    "modelType": "M3",
+    "subdimension": "Gestion du cycle de vie des données (DLM)",
+    "axis": 2,
+    "axisLabel": "Technologique",
+    "references": [
+      "DAMA DMBOK 2",
+      "ISO 8000-1",
+      "GDPR Art 17"
+    ],
+    "definition": "Gestion complète du cycle de vie des données de la création à l'archivage/suppression avec automatisation",
+    "questions": [
+      {
+        "id": "M3-7.4-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Une politique de cycle de vie des données (création, stockage, archivage, suppression) est-elle définie ?",
+        "proof": "Politique DLM documentée avec durées de rétention par type de donnée"
+      },
+      {
+        "id": "M3-7.4-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "L'archivage et la suppression automatiques des données sont-ils mis en oeuvre selon la politique DLM ?",
+        "proof": "Rapport d'exécution DLM avec volumes archivés et supprimés"
+      },
+      {
+        "id": "M3-7.4-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "La conformité du DLM aux exigences légales (RGPD, archivage légal) est-elle auditée ?",
+        "proof": "Rapport d'audit de conformité DLM"
+      },
+      {
+        "id": "M3-7.4-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "Le DLM est-il piloté par des politiques intelligentes (IA de classification, tiered storage) ?",
+        "proof": "Système de classification IA et stockage hiérarchique opérationnel"
+      }
+    ],
+    "kpiField": {
+      "label": "Taux de données archivées / supprimées selon la politique DLM (%)",
+      "unit": "%",
+      "formula": "(données traitées selon DLM / données éligibles DLM) × 100",
+      "helpText": "Indiquez le pourcentage des données qui respectent la politique de cycle de vie définie (archivées ou supprimées dans les délais prévus)"
+    },
+    "thresholds": {
+      "L1": 20,
+      "L2": 40,
+      "L3": 65,
+      "L4": 85,
+      "L5": 97
+    }
+  },
+  {
+    "id": "M3-8.1",
+    "modelType": "M3",
+    "subdimension": "Stratégie multi-cloud et portabilité",
+    "axis": 2,
+    "axisLabel": "Technologique",
+    "references": [
+      "NIST SP 800-145",
+      "GAIA-X",
+      "EU Data Act"
+    ],
+    "definition": "Éviter le vendor lock-in grâce à des architectures portables (containers, Kubernetes) et une stratégie multi-cloud active",
+    "questions": [
+      {
+        "id": "M3-8.1-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Une stratégie anti-lock-in avec standards de portabilité (containers, IaC) est-elle appliquée ?",
+        "proof": "Politique de portabilité cloud avec standards documentés"
+      },
+      {
+        "id": "M3-8.1-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Les workloads critiques sont-ils déployables sur au moins 2 clouds différents ?",
+        "proof": "Rapport de portabilité multi-cloud des workloads critiques"
+      },
+      {
+        "id": "M3-8.1-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Le risque de vendor lock-in est-il évalué et la dépendance envers chaque cloud est-elle mesurée ?",
+        "proof": "Rapport d'analyse de dépendance cloud et scoring lock-in"
+      },
+      {
+        "id": "M3-8.1-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "L'organisation contribue-t-elle à des initiatives de souveraineté cloud (GAIA-X, cloud de confiance) ?",
+        "proof": "Participation à des initiatives de cloud souverain ou GAIA-X"
+      }
+    ],
+    "kpiField": {
+      "label": "Taux de workloads portables multi-cloud (%)",
+      "unit": "%",
+      "formula": "(workloads pouvant migrer sur un autre cloud en < 48h / workloads totaux) × 100",
+      "helpText": "Indiquez le pourcentage de vos workloads cloud qui peuvent être migrés sur un autre fournisseur cloud en moins de 48h sans modification majeure"
+    },
+    "thresholds": {
+      "L1": 5,
+      "L2": 20,
+      "L3": 40,
+      "L4": 65,
+      "L5": 85
+    }
+  },
+  {
+    "id": "M3-8.2",
+    "modelType": "M3",
+    "subdimension": "Gestion des configurations (IaC et GitOps)",
+    "axis": 2,
+    "axisLabel": "Technologique",
+    "references": [
+      "HashiCorp Terraform",
+      "CNCF GitOps",
+      "DORA"
+    ],
+    "definition": "Infrastructure entièrement gérée as code avec GitOps, immutabilité et dérive de configuration détectée automatiquement",
+    "questions": [
+      {
+        "id": "M3-8.2-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Une stratégie IaC couvrant 100% de l'infrastructure avec GitOps est-elle définie ?",
+        "proof": "Politique IaC et GitOps avec repositories infrastructure"
+      },
+      {
+        "id": "M3-8.2-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Plus de 80% de l'infrastructure est-elle gérée via IaC (Terraform, Pulumi, Ansible) ?",
+        "proof": "Rapport de couverture IaC de l'infrastructure"
+      },
+      {
+        "id": "M3-8.2-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "La dérive de configuration (config drift) est-elle détectée et corrigée automatiquement ?",
+        "proof": "Rapport de détection et correction automatique de config drift"
+      },
+      {
+        "id": "M3-8.2-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "Les politiques de conformité (Policy as Code) sont-elles appliquées automatiquement au déploiement ?",
+        "proof": "Policy as Code opérationnel (OPA, Kyverno) avec enforcement automatique"
+      }
+    ],
+    "kpiField": {
+      "label": "Taux d'infrastructure gérée as code (IaC) (%)",
+      "unit": "%",
+      "formula": "(ressources infrastructure gérées par IaC / ressources totales) × 100",
+      "helpText": "Indiquez le pourcentage de ressources d'infrastructure (serveurs, réseaux, services cloud) gérées via Infrastructure as Code"
+    },
+    "thresholds": {
+      "L1": 5,
+      "L2": 20,
+      "L3": 50,
+      "L4": 80,
+      "L5": 97
+    }
+  },
+  {
+    "id": "M3-8.3",
+    "modelType": "M3",
+    "subdimension": "Résilience applicative et chaos engineering",
+    "axis": 2,
+    "axisLabel": "Technologique",
+    "references": [
+      "Chaos Engineering (Netflix)",
+      "SRE Google",
+      "DORA"
+    ],
+    "definition": "Pratique du chaos engineering pour tester et renforcer la résilience des systèmes en conditions d'échec réelles",
+    "questions": [
+      {
+        "id": "M3-8.3-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Un programme de chaos engineering avec expériences définies est-il formalisé ?",
+        "proof": "Programme chaos engineering avec game days planifiés"
+      },
+      {
+        "id": "M3-8.3-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Des expériences chaos (injection de pannes, latence, saturation) sont-elles menées en production ?",
+        "proof": "Rapport d'expériences chaos engineering en production"
+      },
+      {
+        "id": "M3-8.3-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Les SLOs (Service Level Objectives) sont-ils définis et respectés lors des expériences chaos ?",
+        "proof": "Rapport de conformité SLOs lors des expériences chaos"
+      },
+      {
+        "id": "M3-8.3-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "Le chaos engineering est-il automatisé en continu (continuous chaos) ?",
+        "proof": "Pipeline de chaos engineering automatisé opérationnel"
+      }
+    ],
+    "kpiField": {
+      "label": "Score de résilience applicative (% SLOs respectés en chaos)",
+      "unit": "%",
+      "formula": "(SLOs maintenus pendant expériences chaos / SLOs totaux testés) × 100",
+      "helpText": "Indiquez le pourcentage des objectifs de niveau de service (SLOs) qui ont été maintenus lors des dernières expériences de chaos engineering"
+    },
+    "thresholds": {
+      "L1": 30,
+      "L2": 50,
+      "L3": 70,
+      "L4": 88,
+      "L5": 97
+    }
+  },
+  {
+    "id": "M3-9.1",
+    "modelType": "M3",
+    "subdimension": "Économie de la donnée et monétisation",
+    "axis": 1,
+    "axisLabel": "Organisationnel",
+    "references": [
+      "EU Data Act",
+      "OCDE Data Economy",
+      "Gartner Infonomics"
+    ],
+    "definition": "Valorisation des actifs data de l'organisation pour créer de nouveaux revenus ou services à forte valeur ajoutée",
+    "questions": [
+      {
+        "id": "M3-9.1-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Une stratégie de valorisation des données (data products, data marketplace) est-elle définie ?",
+        "proof": "Stratégie data economy avec business cases de valorisation"
+      },
+      {
+        "id": "M3-9.1-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Des data products sont-ils exposés à des partenaires ou sur un marketplace de données ?",
+        "proof": "Catalogue de data products avec statistiques d'utilisation"
+      },
+      {
+        "id": "M3-9.1-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "La valeur économique générée par les data products est-elle mesurée ?",
+        "proof": "Rapport de valeur économique des data products"
+      },
+      {
+        "id": "M3-9.1-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "L'organisation participe-t-elle à des Data Spaces sectoriels ou nationaux ?",
+        "proof": "Participation active à un Data Space sectoriel (GAIA-X, IDSA...)"
+      }
+    ],
+    "kpiField": {
+      "label": "Revenus ou valeur générés par les data products",
+      "unit": "kTND/an",
+      "formula": "Somme de la valeur économique créée par les data products",
+      "helpText": "Indiquez la valeur économique annuelle (en milliers de dinars) générée par vos data products (nouvelles recettes, économies, services créés)"
+    },
+    "thresholds": {
+      "L1": 0,
+      "L2": 50,
+      "L3": 200,
+      "L4": 1000,
+      "L5": 5000
+    }
+  },
+  {
+    "id": "M3-9.2",
+    "modelType": "M3",
+    "subdimension": "Prédiction et optimisation opérationnelle par l'IA",
+    "axis": 2,
+    "axisLabel": "Technologique",
+    "references": [
+      "Gartner AI in Operations",
+      "ISO/IEC 42001"
+    ],
+    "definition": "Utilisation de l'IA pour optimiser les opérations en temps réel (planification, allocation de ressources, maintenance prédictive)",
+    "questions": [
+      {
+        "id": "M3-9.2-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Des cas d'usage d'optimisation opérationnelle par l'IA sont-ils identifiés et priorisés ?",
+        "proof": "Catalogue de cas d'usage IA opérationnels avec ROI estimé"
+      },
+      {
+        "id": "M3-9.2-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Des modèles IA d'optimisation sont-ils intégrés dans au moins 3 processus opérationnels clés ?",
+        "proof": "Rapport de déploiement des modèles IA dans les processus opérationnels"
+      },
+      {
+        "id": "M3-9.2-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "L'impact de l'IA sur l'efficacité opérationnelle (coût, délai, qualité) est-il mesuré ?",
+        "proof": "Rapport d'impact IA sur les KPIs opérationnels"
+      },
+      {
+        "id": "M3-9.2-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "L'IA prescriptive (recommandations actionnables automatiques) est-elle adoptée dans les opérations ?",
+        "proof": "Systèmes d'IA prescriptive avec boucles de décision automatisées"
+      }
+    ],
+    "kpiField": {
+      "label": "Gain d'efficacité opérationnelle grâce à l'IA (%)",
+      "unit": "%",
+      "formula": "((performance avant IA - performance après IA) / performance avant IA) × 100",
+      "helpText": "Indiquez le gain d'efficacité opérationnelle mesuré (réduction de coûts, délais ou erreurs) dans les processus où l'IA a été déployée"
+    },
+    "thresholds": {
+      "L1": 0,
+      "L2": 5,
+      "L3": 15,
+      "L4": 30,
+      "L5": 50
+    }
+  },
+  {
+    "id": "M3-9.3",
+    "modelType": "M3",
+    "subdimension": "Conformité réglementaire proactive (RegTech)",
+    "axis": 1,
+    "axisLabel": "Organisationnel",
+    "references": [
+      "EU AI Act",
+      "DORA Regulation",
+      "NIS2",
+      "ISO 42001"
+    ],
+    "definition": "Utilisation des RegTech (regulatory technology) pour automatiser la veille réglementaire, la conformité et le reporting",
+    "questions": [
+      {
+        "id": "M3-9.3-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Un programme RegTech avec veille réglementaire automatisée est-il défini ?",
+        "proof": "Programme RegTech avec outils de veille réglementaire automatisés"
+      },
+      {
+        "id": "M3-9.3-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Le reporting réglementaire est-il automatisé pour au moins 3 réglementations majeures ?",
+        "proof": "Rapport de déploiement du reporting réglementaire automatisé"
+      },
+      {
+        "id": "M3-9.3-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Les évolutions réglementaires sont-elles détectées et intégrées dans les systèmes dans des délais définis ?",
+        "proof": "KPI de délai d'intégration des évolutions réglementaires"
+      },
+      {
+        "id": "M3-9.3-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "L'organisation dialogue-t-elle avec les régulateurs pour anticiper les futures évolutions ?",
+        "proof": "Participation à des groupes de travail réglementaires avec régulateurs"
+      }
+    ],
+    "kpiField": {
+      "label": "Délai moyen d'intégration des évolutions réglementaires (jours)",
+      "unit": "jours",
+      "formula": "Somme des délais intégration réglementaire / nombre d'évolutions",
+      "helpText": "Indiquez le délai moyen (en jours) entre la publication d'une évolution réglementaire et son intégration opérationnelle dans les systèmes"
+    },
+    "thresholds": {
+      "L1": 365,
+      "L2": 180,
+      "L3": 90,
+      "L4": 30,
+      "L5": 10
+    }
+  },
+  {
+    "id": "M3-9.4",
+    "modelType": "M3",
+    "subdimension": "Leadership dans la standardisation numérique",
+    "axis": 1,
+    "axisLabel": "Organisationnel",
+    "references": [
+      "ISO/IEC JTC1",
+      "IEEE",
+      "ETSI",
+      "W3C"
+    ],
+    "definition": "Contribution active aux organismes de standardisation numérique pour influencer les standards sectoriels et internationaux",
+    "questions": [
+      {
+        "id": "M3-9.4-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Une stratégie de contribution aux standards numériques sectoriels est-elle définie ?",
+        "proof": "Stratégie de participation aux organismes de standardisation"
+      },
+      {
+        "id": "M3-9.4-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "L'organisation participe-t-elle activement à au moins 2 organismes de standardisation ?",
+        "proof": "Rapports de participation aux groupes de standardisation (ISO, IEEE, W3C...)"
+      },
+      {
+        "id": "M3-9.4-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "L'influence de l'organisation sur les standards est-elle mesurée (propositions acceptées) ?",
+        "proof": "Rapport de contribution aux standards avec propositions retenues"
+      },
+      {
+        "id": "M3-9.4-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "L'organisation co-édite-t-elle des normes ou guides sectoriels numériques ?",
+        "proof": "Co-édition de normes ou white papers sectoriels numériques"
+      }
+    ],
+    "kpiField": {
+      "label": "Nombre de contributions actives aux organismes de standardisation",
+      "unit": "nombre",
+      "formula": "Comptage des groupes de travail standardisation avec participation active",
+      "helpText": "Indiquez le nombre d'organismes de standardisation numérique (ISO, IEEE, W3C, ETSI...) dans lesquels l'organisation a une participation active (votes, propositions)"
+    },
+    "thresholds": {
+      "L1": 0,
+      "L2": 1,
+      "L3": 2,
+      "L4": 4,
+      "L5": 7
+    }
+  },
+  {
+    "id": "M3-9.5",
+    "modelType": "M3",
+    "subdimension": "Résilience organisationnelle face aux disruptions numériques",
+    "axis": 1,
+    "axisLabel": "Organisationnel",
+    "references": [
+      "ISO 22316 Resilience",
+      "WEF Digital Resilience",
+      "McKinsey Organizational Resilience"
+    ],
+    "definition": "Capacité de l'organisation à anticiper, absorber et se transformer face aux disruptions numériques majeures",
+    "questions": [
+      {
+        "id": "M3-9.5-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Un programme de résilience organisationnelle face aux disruptions numériques est-il formalisé ?",
+        "proof": "Programme de résilience organisationnelle numérique avec scénarios de disruption"
+      },
+      {
+        "id": "M3-9.5-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Des exercices de simulation de disruption numérique (crise cyber majeure, obsolescence technologique) sont-ils menés ?",
+        "proof": "Rapport de simulation de disruption numérique majeure"
+      },
+      {
+        "id": "M3-9.5-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "La capacité de l'organisation à se transformer rapidement est-elle mesurée (time-to-pivot) ?",
+        "proof": "Indicateur de time-to-pivot organisationnel numérique"
+      },
+      {
+        "id": "M3-9.5-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "L'organisation intègre-t-elle en continu les signaux faibles de disruption numérique dans sa stratégie ?",
+        "proof": "Processus de veille et intégration des signaux faibles numériques"
+      }
+    ],
+    "kpiField": {
+      "label": "Score de résilience organisationnelle numérique (/10)",
+      "unit": "/10",
+      "formula": "Score composite de résilience organisationnelle face au numérique",
+      "helpText": "Indiquez le score de résilience organisationnelle numérique évalué selon votre référentiel (capacité à absorber et se transformer face aux disruptions digitales), sur 10"
+    },
+    "thresholds": {
+      "L1": 2,
+      "L2": 4,
+      "L3": 6,
+      "L4": 8,
+      "L5": 9.5
+    }
+  },
+  {
+    "id": "M3-9.6",
+    "modelType": "M3",
+    "subdimension": "Écosystème numérique et plateforme bilatérale",
+    "axis": 1,
+    "axisLabel": "Organisationnel",
+    "references": [
+      "Platform Revolution",
+      "Gartner Platform Strategy",
+      "EU Digital Markets Act"
+    ],
+    "definition": "Construction d'une plateforme numérique bilatérale créant de la valeur pour producteurs et consommateurs de services",
+    "questions": [
+      {
+        "id": "M3-9.6-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Une stratégie de plateforme numérique bilatérale avec modèle de gouvernance est-elle définie ?",
+        "proof": "Stratégie plateforme bilatérale avec business model documenté"
+      },
+      {
+        "id": "M3-9.6-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "La plateforme numérique est-elle opérationnelle avec des producteurs et des consommateurs actifs ?",
+        "proof": "Rapport d'activité de la plateforme bilatérale avec métriques d'usage"
+      },
+      {
+        "id": "M3-9.6-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Les effets de réseau et la liquidité de la plateforme sont-ils mesurés ?",
+        "proof": "Rapport de métriques de plateforme (NPS, GMV, taux d'engagement)"
+      },
+      {
+        "id": "M3-9.6-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "La plateforme évolue-t-elle vers un écosystème numérique avec des tiers développeurs ?",
+        "proof": "Programme de tiers développeurs avec SDK et conditions d'accès"
+      }
+    ],
+    "kpiField": {
+      "label": "Nombre de participants actifs sur la plateforme numérique",
+      "unit": "nombre",
+      "formula": "Comptage des utilisateurs actifs mensuels (producteurs + consommateurs)",
+      "helpText": "Indiquez le nombre total de participants actifs (organisations producteurs + usagers consommateurs) sur votre plateforme numérique bilatérale"
+    },
+    "thresholds": {
+      "L1": 0,
+      "L2": 10,
+      "L3": 50,
+      "L4": 200,
+      "L5": 1000
+    }
+  },
+  {
+    "id": "M3-9.7",
+    "modelType": "M3",
+    "subdimension": "Maturité culturelle de l'IA et adoption responsable",
+    "axis": 3,
+    "axisLabel": "Culturel",
+    "references": [
+      "OCDE Principes IA",
+      "EU AI Act",
+      "Alan Turing Institute"
+    ],
+    "definition": "Culture organisationnelle mature vis-à-vis de l'IA : compréhension, confiance, usage responsable et collaboration humain-IA",
+    "questions": [
+      {
+        "id": "M3-9.7-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Un programme de culture IA (AI literacy, usage responsable) pour l'ensemble des collaborateurs est-il défini ?",
+        "proof": "Programme d'AI literacy avec parcours par population et niveau"
+      },
+      {
+        "id": "M3-9.7-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Plus de 70% des collaborateurs ont-ils suivi une formation à l'IA (AI literacy) ?",
+        "proof": "Bilan de réalisation du programme AI literacy"
+      },
+      {
+        "id": "M3-9.7-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Le niveau de confiance et de compréhension de l'IA par les collaborateurs est-il mesuré ?",
+        "proof": "Enquête sur la confiance et la maturité IA des collaborateurs"
+      },
+      {
+        "id": "M3-9.7-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "L'organisation pratique-t-elle l'augmentation humaine (human-in-the-loop) comme norme dans ses processus IA ?",
+        "proof": "Documentation du modèle human-in-the-loop dans les processus IA critiques"
+      }
+    ],
+    "kpiField": {
+      "label": "Score AI literacy des collaborateurs (/5)",
+      "unit": "/5",
+      "formula": "Score moyen d'AI literacy évalué sur l'ensemble des collaborateurs",
+      "helpText": "Indiquez le score moyen d'alphabétisation à l'IA (AI literacy) de vos collaborateurs, mesuré via des évaluations standardisées (sur 5)"
+    },
+    "thresholds": {
+      "L1": 1,
+      "L2": 2,
+      "L3": 3,
+      "L4": 4,
+      "L5": 4.7
+    }
+  }
+]

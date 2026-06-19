@@ -1,0 +1,155 @@
+[
+  {
+    "id": "M1-1.1",
+    "modelType": "M1",
+    "subdimension": "Gouvernance IT de base",
+    "axis": 1,
+    "axisLabel": "Organisationnel",
+    "references": ["ISO 38500", "CMMI V3.0 GP 2.1-2.3"],
+    "definition": "Structure minimale de décision IT permettant de prendre des décisions éclairées sur les investissements numériques",
+    "questions": [
+      { "id": "M1-1.1-P", "phase": "P", "weight": 0.30, "label": "Existe-t-il une personne ou un comité responsable des décisions IT ?", "proof": "Organigramme ou délibération du conseil municipal" },
+      { "id": "M1-1.1-D", "phase": "D", "weight": 0.40, "label": "Les décisions IT ont-elles été formalisées dans les 12 derniers mois ?", "proof": "Procès-verbal de réunion ou note de service" },
+      { "id": "M1-1.1-C", "phase": "C", "weight": 0.20, "label": "Un bilan des décisions IT est-il réalisé annuellement ?", "proof": "Rapport de bilan IT annuel" },
+      { "id": "M1-1.1-A", "phase": "A", "weight": 0.10, "label": "Les dysfonctionnements IT font-ils l'objet de corrections formalisées ?", "proof": "Plan d'action correctif documenté" }
+    ],
+    "kpiField": { "label": "Taux de gouvernance IT", "unit": "%", "formula": "(décisions formalisées / décisions total) × 100", "helpText": "Indiquez le pourcentage de décisions IT qui ont été formalisées par écrit" },
+    "thresholds": { "L1": 20, "L2": 40, "L3": 60, "L4": 80, "L5": 100 }
+  },
+  {
+    "id": "M1-1.2",
+    "modelType": "M1",
+    "subdimension": "Budget digital minimal",
+    "axis": 1,
+    "axisLabel": "Organisationnel",
+    "references": ["ISO 38500", "ITIL 4"],
+    "definition": "Allocation budgétaire minimale pour les investissements numériques de la structure",
+    "questions": [
+      { "id": "M1-1.2-P", "phase": "P", "weight": 0.30, "label": "Un budget dédié au numérique est-il alloué annuellement ?", "proof": "Document budgétaire avec ligne IT" },
+      { "id": "M1-1.2-D", "phase": "D", "weight": 0.40, "label": "Le budget IT a-t-il été utilisé conformément aux priorités planifiées ?", "proof": "Rapport d'exécution budgétaire IT" },
+      { "id": "M1-1.2-C", "phase": "C", "weight": 0.20, "label": "Une évaluation du ROI des dépenses IT est-elle effectuée ?", "proof": "Rapport d'évaluation des investissements IT" },
+      { "id": "M1-1.2-A", "phase": "A", "weight": 0.10, "label": "Les dépassements ou sous-consommations IT sont-ils analysés et corrigés ?", "proof": "Compte-rendu d'analyse budgétaire IT" }
+    ],
+    "kpiField": { "label": "Ratio budget digital / budget total", "unit": "%", "formula": "(budget IT / budget total) × 100", "helpText": "Indiquez le pourcentage du budget total alloué au numérique" },
+    "thresholds": { "L1": 1, "L2": 3, "L3": 5, "L4": 8, "L5": 10 }
+  },
+  {
+    "id": "M1-1.3",
+    "modelType": "M1",
+    "subdimension": "Connectivité de base",
+    "axis": 2,
+    "axisLabel": "Technologique",
+    "references": ["ITU", "CMMI V3.0"],
+    "definition": "Infrastructure réseau minimale permettant les opérations numériques essentielles",
+    "questions": [
+      { "id": "M1-1.3-P", "phase": "P", "weight": 0.30, "label": "Un plan de connectivité (internet, réseau local) est-il documenté ?", "proof": "Plan réseau ou contrat de service internet" },
+      { "id": "M1-1.3-D", "phase": "D", "weight": 0.40, "label": "La connexion internet est-elle opérationnelle dans tous les espaces de travail clés ?", "proof": "Rapport de couverture réseau" },
+      { "id": "M1-1.3-C", "phase": "C", "weight": 0.20, "label": "La qualité de la connectivité est-elle mesurée et documentée ?", "proof": "Rapport de performance réseau" },
+      { "id": "M1-1.3-A", "phase": "A", "weight": 0.10, "label": "Des actions correctives sont-elles menées en cas de coupure ou dégradation ?", "proof": "Tickets de support réseau traités" }
+    ],
+    "kpiField": { "label": "Taux de disponibilité réseau", "unit": "%", "formula": "(heures réseau disponible / heures totales) × 100", "helpText": "Indiquez le taux de disponibilité de la connexion internet sur les 12 derniers mois" },
+    "thresholds": { "L1": 50, "L2": 70, "L3": 85, "L4": 95, "L5": 99 }
+  },
+  {
+    "id": "M1-2.1",
+    "modelType": "M1",
+    "subdimension": "Équipement informatique de base",
+    "axis": 2,
+    "axisLabel": "Technologique",
+    "references": ["ITU", "ISO 38500"],
+    "definition": "Parc informatique minimal permettant le travail numérique des agents",
+    "questions": [
+      { "id": "M1-2.1-P", "phase": "P", "weight": 0.30, "label": "Un inventaire du parc informatique est-il maintenu à jour ?", "proof": "Inventaire matériel daté et signé" },
+      { "id": "M1-2.1-D", "phase": "D", "weight": 0.40, "label": "Les équipements sont-ils opérationnels et utilisés par les agents ?", "proof": "Rapport d'utilisation des équipements" },
+      { "id": "M1-2.1-C", "phase": "C", "weight": 0.20, "label": "L'état du parc est-il évalué périodiquement (obsolescence, pannes) ?", "proof": "Rapport d'audit matériel" },
+      { "id": "M1-2.1-A", "phase": "A", "weight": 0.10, "label": "Un plan de renouvellement du parc est-il en place ?", "proof": "Plan pluriannuel d'équipement IT" }
+    ],
+    "kpiField": { "label": "Taux d'équipement des agents", "unit": "%", "formula": "(agents disposant d'un poste de travail / agents total) × 100", "helpText": "Indiquez le pourcentage d'agents disposant d'un équipement informatique fonctionnel" },
+    "thresholds": { "L1": 20, "L2": 40, "L3": 60, "L4": 80, "L5": 95 }
+  },
+  {
+    "id": "M1-2.2",
+    "modelType": "M1",
+    "subdimension": "Logiciels métier de base",
+    "axis": 2,
+    "axisLabel": "Technologique",
+    "references": ["ISO 38500", "ITIL 4"],
+    "definition": "Applications logicielles couvrant les fonctions essentielles de la structure",
+    "questions": [
+      { "id": "M1-2.2-P", "phase": "P", "weight": 0.30, "label": "Les logiciels métier nécessaires sont-ils identifiés et documentés ?", "proof": "Liste des logiciels métier validée" },
+      { "id": "M1-2.2-D", "phase": "D", "weight": 0.40, "label": "Les logiciels sont-ils effectivement utilisés par les agents concernés ?", "proof": "Rapport d'utilisation des licences logicielles" },
+      { "id": "M1-2.2-C", "phase": "C", "weight": 0.20, "label": "Les logiciels sont-ils mis à jour et maintenus régulièrement ?", "proof": "Journal de mises à jour logicielles" },
+      { "id": "M1-2.2-A", "phase": "A", "weight": 0.10, "label": "Les dysfonctionnements logiciels font-ils l'objet d'un suivi et de corrections ?", "proof": "Tickets de support logiciel traités" }
+    ],
+    "kpiField": { "label": "Taux de couverture logicielle", "unit": "%", "formula": "(fonctions métier couvertes par un logiciel / fonctions métier total) × 100", "helpText": "Indiquez le pourcentage des fonctions métier couvertes par un logiciel dédié" },
+    "thresholds": { "L1": 20, "L2": 40, "L3": 60, "L4": 80, "L5": 95 }
+  },
+  {
+    "id": "M1-3.1",
+    "modelType": "M1",
+    "subdimension": "Compétences numériques de base des agents",
+    "axis": 3,
+    "axisLabel": "Culturel",
+    "references": ["CMMI V3.0 OT", "DigComp 2.2"],
+    "definition": "Niveau minimal de compétences numériques permettant aux agents d'utiliser les outils IT",
+    "questions": [
+      { "id": "M1-3.1-P", "phase": "P", "weight": 0.30, "label": "Un plan de formation numérique pour les agents est-il élaboré ?", "proof": "Plan de formation annuel incluant le digital" },
+      { "id": "M1-3.1-D", "phase": "D", "weight": 0.40, "label": "Des formations numériques ont-elles été réalisées dans les 12 derniers mois ?", "proof": "Attestations ou feuilles de présence de formations" },
+      { "id": "M1-3.1-C", "phase": "C", "weight": 0.20, "label": "L'impact des formations sur l'utilisation des outils est-il évalué ?", "proof": "Rapport d'évaluation post-formation" },
+      { "id": "M1-3.1-A", "phase": "A", "weight": 0.10, "label": "Le plan de formation est-il ajusté selon les besoins identifiés ?", "proof": "Révision documentée du plan de formation" }
+    ],
+    "kpiField": { "label": "Taux d'agents formés au numérique", "unit": "%", "formula": "(agents formés / agents concernés) × 100", "helpText": "Indiquez le pourcentage d'agents ayant reçu au moins une formation numérique dans les 12 derniers mois" },
+    "thresholds": { "L1": 10, "L2": 25, "L3": 50, "L4": 75, "L5": 90 }
+  },
+  {
+    "id": "M1-3.2",
+    "modelType": "M1",
+    "subdimension": "Services numériques citoyens de base",
+    "axis": 1,
+    "axisLabel": "Organisationnel",
+    "references": ["ISO 9241", "UN e-Government"],
+    "definition": "Services numériques minimaux offerts aux citoyens / clients de la structure",
+    "questions": [
+      { "id": "M1-3.2-P", "phase": "P", "weight": 0.30, "label": "Une liste des services numériques à offrir aux citoyens est-elle définie ?", "proof": "Catalogue de services numériques validé" },
+      { "id": "M1-3.2-D", "phase": "D", "weight": 0.40, "label": "Ces services numériques sont-ils effectivement accessibles aux citoyens ?", "proof": "Rapport de disponibilité des services en ligne" },
+      { "id": "M1-3.2-C", "phase": "C", "weight": 0.20, "label": "L'utilisation et la satisfaction des services numériques sont-elles mesurées ?", "proof": "Enquête de satisfaction ou statistiques d'utilisation" },
+      { "id": "M1-3.2-A", "phase": "A", "weight": 0.10, "label": "Les services numériques sont-ils améliorés suite aux retours citoyens ?", "proof": "Liste des améliorations apportées aux services" }
+    ],
+    "kpiField": { "label": "Taux de services numériques déployés", "unit": "%", "formula": "(services numériques disponibles / services planifiés) × 100", "helpText": "Indiquez le pourcentage de services numériques citoyens effectivement déployés" },
+    "thresholds": { "L1": 10, "L2": 25, "L3": 50, "L4": 75, "L5": 90 }
+  },
+  {
+    "id": "M1-4.1",
+    "modelType": "M1",
+    "subdimension": "Sécurité informatique de base",
+    "axis": 2,
+    "axisLabel": "Technologique",
+    "references": ["ISO 27001", "CMMI V3.0 SEC"],
+    "definition": "Mesures minimales de sécurité informatique protégeant les données et systèmes",
+    "questions": [
+      { "id": "M1-4.1-P", "phase": "P", "weight": 0.30, "label": "Une politique de mots de passe et d'accès est-elle définie et communiquée ?", "proof": "Politique de sécurité informatique documentée" },
+      { "id": "M1-4.1-D", "phase": "D", "weight": 0.40, "label": "Des sauvegardes régulières des données critiques sont-elles effectuées ?", "proof": "Journal de sauvegardes avec fréquence et résultat" },
+      { "id": "M1-4.1-C", "phase": "C", "weight": 0.20, "label": "Les incidents de sécurité sont-ils recensés et analysés ?", "proof": "Registre des incidents de sécurité" },
+      { "id": "M1-4.1-A", "phase": "A", "weight": 0.10, "label": "Des mesures correctives suite aux incidents sont-elles mises en place ?", "proof": "Plan de correction post-incident" }
+    ],
+    "kpiField": { "label": "Taux de conformité sécurité de base", "unit": "%", "formula": "(critères sécurité respectés / critères sécurité requis) × 100", "helpText": "Indiquez le pourcentage de critères de sécurité de base effectivement mis en place" },
+    "thresholds": { "L1": 20, "L2": 40, "L3": 60, "L4": 80, "L5": 95 }
+  },
+  {
+    "id": "M1-4.2",
+    "modelType": "M1",
+    "subdimension": "Culture numérique et adoption interne",
+    "axis": 3,
+    "axisLabel": "Culturel",
+    "references": ["DigComp 2.2", "CMMI V3.0"],
+    "definition": "Niveau d'adhésion et de culture numérique au sein de la structure",
+    "questions": [
+      { "id": "M1-4.2-P", "phase": "P", "weight": 0.30, "label": "Une communication sur les bénéfices du numérique est-elle faite en interne ?", "proof": "Support de communication interne sur le digital" },
+      { "id": "M1-4.2-D", "phase": "D", "weight": 0.40, "label": "Les agents utilisent-ils les outils numériques dans leur travail quotidien ?", "proof": "Rapport d'utilisation des outils numériques" },
+      { "id": "M1-4.2-C", "phase": "C", "weight": 0.20, "label": "Le niveau d'adoption numérique est-il mesuré périodiquement ?", "proof": "Enquête interne sur l'usage du numérique" },
+      { "id": "M1-4.2-A", "phase": "A", "weight": 0.10, "label": "Des actions sont-elles menées pour lever les freins à l'adoption numérique ?", "proof": "Plan d'accompagnement au changement numérique" }
+    ],
+    "kpiField": { "label": "Indice d'adoption numérique interne", "unit": "%", "formula": "(agents utilisant régulièrement les outils numériques / agents total) × 100", "helpText": "Indiquez le pourcentage d'agents utilisant régulièrement les outils numériques dans leur travail" },
+    "thresholds": { "L1": 20, "L2": 40, "L3": 60, "L4": 80, "L5": 90 }
+  }
+]

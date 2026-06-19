@@ -1,0 +1,1387 @@
+[
+  {
+    "id": "M2-1.1",
+    "modelType": "M2",
+    "subdimension": "Gouvernance IT structurée",
+    "axis": 1,
+    "axisLabel": "Organisationnel",
+    "references": [
+      "ISO 38500",
+      "COBIT 2019",
+      "CMMI V3.0 GP 3.1"
+    ],
+    "definition": "Comité IT formalisé avec mandat clair, réunions régulières et indicateurs de suivi",
+    "questions": [
+      {
+        "id": "M2-1.1-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Un comité IT formalisé (charte, membres, fréquence) est-il en place ?",
+        "proof": "Charte du comité IT signée par la direction"
+      },
+      {
+        "id": "M2-1.1-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Le comité IT se réunit-il régulièrement (a minima trimestriellement) ?",
+        "proof": "Procès-verbaux de réunion trimestriels"
+      },
+      {
+        "id": "M2-1.1-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Les décisions du comité IT font-elles l'objet d'un tableau de bord de suivi ?",
+        "proof": "Tableau de bord IT avec indicateurs de réalisation"
+      },
+      {
+        "id": "M2-1.1-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "La gouvernance IT est-elle révisée annuellement pour s'adapter aux besoins ?",
+        "proof": "Compte-rendu de révision annuelle de la gouvernance IT"
+      }
+    ],
+    "kpiField": {
+      "label": "Taux de réunions IT tenues / planifiées",
+      "unit": "%",
+      "formula": "(réunions IT tenues / réunions planifiées) × 100",
+      "helpText": "Indiquez le pourcentage de réunions IT planifiées qui ont effectivement eu lieu"
+    },
+    "thresholds": {
+      "L1": 20,
+      "L2": 40,
+      "L3": 60,
+      "L4": 80,
+      "L5": 100
+    }
+  },
+  {
+    "id": "M2-1.2",
+    "modelType": "M2",
+    "subdimension": "Stratégie numérique formalisée",
+    "axis": 1,
+    "axisLabel": "Organisationnel",
+    "references": [
+      "ISO 38500",
+      "COBIT 2019 APO02"
+    ],
+    "definition": "Stratégie numérique documentée, alignée sur la stratégie globale, avec objectifs mesurables et feuille de route",
+    "questions": [
+      {
+        "id": "M2-1.2-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Une stratégie numérique pluriannuelle est-elle documentée et validée par la direction ?",
+        "proof": "Document de stratégie numérique approuvé"
+      },
+      {
+        "id": "M2-1.2-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "La feuille de route numérique est-elle effectivement mise en œuvre selon le calendrier ?",
+        "proof": "Rapport d'avancement de la feuille de route numérique"
+      },
+      {
+        "id": "M2-1.2-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Les objectifs numériques sont-ils mesurés via des KPIs définis ?",
+        "proof": "Tableau de bord stratégique numérique avec KPIs"
+      },
+      {
+        "id": "M2-1.2-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "La stratégie numérique est-elle mise à jour annuellement selon les résultats ?",
+        "proof": "Révision annuelle documentée de la stratégie numérique"
+      }
+    ],
+    "kpiField": {
+      "label": "Taux de réalisation des objectifs numériques",
+      "unit": "%",
+      "formula": "(objectifs numériques atteints / objectifs planifiés) × 100",
+      "helpText": "Indiquez le pourcentage d'objectifs numériques de l'année effectivement atteints"
+    },
+    "thresholds": {
+      "L1": 10,
+      "L2": 30,
+      "L3": 50,
+      "L4": 70,
+      "L5": 90
+    }
+  },
+  {
+    "id": "M2-1.3",
+    "modelType": "M2",
+    "subdimension": "Gestion de portefeuille projets IT",
+    "axis": 1,
+    "axisLabel": "Organisationnel",
+    "references": [
+      "COBIT 2019 APO05",
+      "PMI PMBOK"
+    ],
+    "definition": "Processus formalisé de sélection, priorisation et suivi des projets IT selon leur valeur et leur risque",
+    "questions": [
+      {
+        "id": "M2-1.3-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Un processus de sélection et priorisation des projets IT est-il formalisé ?",
+        "proof": "Procédure de sélection de projets IT avec critères documentés"
+      },
+      {
+        "id": "M2-1.3-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Les projets IT sont-ils suivis selon un tableau de bord (budget, délais, qualité) ?",
+        "proof": "Tableau de bord de portefeuille projets IT"
+      },
+      {
+        "id": "M2-1.3-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Les écarts de réalisation (délais, budget) sont-ils analysés systématiquement ?",
+        "proof": "Rapport d'analyse des écarts projets IT"
+      },
+      {
+        "id": "M2-1.3-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "Les leçons apprises des projets IT sont-elles capitalisées et appliquées ?",
+        "proof": "Base de connaissances projets IT avec retours d'expérience"
+      }
+    ],
+    "kpiField": {
+      "label": "Taux de projets IT livrés dans les délais",
+      "unit": "%",
+      "formula": "(projets IT livrés à temps / projets IT lancés) × 100",
+      "helpText": "Indiquez le pourcentage de projets IT livrés dans les délais initialement prévus"
+    },
+    "thresholds": {
+      "L1": 10,
+      "L2": 25,
+      "L3": 50,
+      "L4": 70,
+      "L5": 85
+    }
+  },
+  {
+    "id": "M2-1.4",
+    "modelType": "M2",
+    "subdimension": "Gestion des risques numériques",
+    "axis": 1,
+    "axisLabel": "Organisationnel",
+    "references": [
+      "ISO 31000",
+      "COBIT 2019 APO12"
+    ],
+    "definition": "Identification, évaluation et traitement formalisés des risques liés au numérique",
+    "questions": [
+      {
+        "id": "M2-1.4-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Un registre des risques numériques est-il maintenu et mis à jour ?",
+        "proof": "Registre des risques numériques daté"
+      },
+      {
+        "id": "M2-1.4-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Des plans de traitement des risques numériques prioritaires sont-ils mis en œuvre ?",
+        "proof": "Plans d'action de traitement des risques IT"
+      },
+      {
+        "id": "M2-1.4-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "L'efficacité des mesures de traitement des risques est-elle évaluée ?",
+        "proof": "Rapport d'évaluation de l'efficacité des contrôles risques"
+      },
+      {
+        "id": "M2-1.4-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "Le registre des risques est-il revu et mis à jour après chaque incident ?",
+        "proof": "Mise à jour du registre risques post-incident documentée"
+      }
+    ],
+    "kpiField": {
+      "label": "Taux de risques numériques traités",
+      "unit": "%",
+      "formula": "(risques avec plan de traitement actif / risques identifiés) × 100",
+      "helpText": "Indiquez le pourcentage de risques numériques identifiés qui font l'objet d'un plan de traitement actif"
+    },
+    "thresholds": {
+      "L1": 10,
+      "L2": 25,
+      "L3": 50,
+      "L4": 70,
+      "L5": 90
+    }
+  },
+  {
+    "id": "M2-1.5",
+    "modelType": "M2",
+    "subdimension": "Conformité réglementaire numérique",
+    "axis": 1,
+    "axisLabel": "Organisationnel",
+    "references": [
+      "RGPD",
+      "Loi 2004-63 Tunisie",
+      "ISO 27001"
+    ],
+    "definition": "Respect des obligations légales et réglementaires en matière de données et systèmes numériques",
+    "questions": [
+      {
+        "id": "M2-1.5-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Les obligations réglementaires numériques applicables sont-elles identifiées et documentées ?",
+        "proof": "Cartographie des obligations réglementaires numériques"
+      },
+      {
+        "id": "M2-1.5-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Les mesures de conformité sont-elles effectivement mises en place ?",
+        "proof": "Rapport de conformité réglementaire numérique"
+      },
+      {
+        "id": "M2-1.5-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Un audit de conformité réglementaire numérique est-il réalisé annuellement ?",
+        "proof": "Rapport d'audit de conformité numérique"
+      },
+      {
+        "id": "M2-1.5-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "Les écarts de conformité sont-ils corrigés dans des délais définis ?",
+        "proof": "Plan de mise en conformité avec jalons de correction"
+      }
+    ],
+    "kpiField": {
+      "label": "Taux de conformité réglementaire numérique",
+      "unit": "%",
+      "formula": "(exigences réglementaires respectées / exigences applicables) × 100",
+      "helpText": "Indiquez le pourcentage des exigences réglementaires numériques applicables qui sont respectées"
+    },
+    "thresholds": {
+      "L1": 20,
+      "L2": 40,
+      "L3": 60,
+      "L4": 80,
+      "L5": 95
+    }
+  },
+  {
+    "id": "M2-1.6",
+    "modelType": "M2",
+    "subdimension": "Budget IT géré et planifié",
+    "axis": 1,
+    "axisLabel": "Organisationnel",
+    "references": [
+      "ISO 38500",
+      "COBIT 2019 APO06"
+    ],
+    "definition": "Budget IT pluriannuel formalisé avec processus d'allocation, de suivi et d'optimisation",
+    "questions": [
+      {
+        "id": "M2-1.6-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Un budget IT pluriannuel (3 ans) est-il établi et documenté ?",
+        "proof": "Budget IT pluriannuel validé par la direction"
+      },
+      {
+        "id": "M2-1.6-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Le budget IT est-il exécuté avec un écart inférieur à 10% du prévisionnel ?",
+        "proof": "Rapport d'exécution budgétaire IT avec analyse des écarts"
+      },
+      {
+        "id": "M2-1.6-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Le ROI des investissements IT est-il calculé et comparé aux prévisions ?",
+        "proof": "Rapport d'analyse ROI des investissements IT"
+      },
+      {
+        "id": "M2-1.6-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "Les économies réalisées grâce au numérique sont-elles documentées et réinvesties ?",
+        "proof": "Rapport d'optimisation des coûts IT"
+      }
+    ],
+    "kpiField": {
+      "label": "Ratio budget IT / budget total",
+      "unit": "%",
+      "formula": "(budget IT / budget total) × 100",
+      "helpText": "Indiquez le pourcentage du budget organisationnel total alloué aux investissements IT"
+    },
+    "thresholds": {
+      "L1": 2,
+      "L2": 4,
+      "L3": 6,
+      "L4": 9,
+      "L5": 12
+    }
+  },
+  {
+    "id": "M2-1.7",
+    "modelType": "M2",
+    "subdimension": "Services numériques multicanaux",
+    "axis": 1,
+    "axisLabel": "Organisationnel",
+    "references": [
+      "UN e-Government",
+      "ISO 9241",
+      "COBIT 2019 APO09"
+    ],
+    "definition": "Offre de services numériques accessibles sur plusieurs canaux (web, mobile, guichet numérique) avec SLAs définis",
+    "questions": [
+      {
+        "id": "M2-1.7-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Un catalogue multicanal de services numériques avec SLAs est-il défini ?",
+        "proof": "Catalogue de services numériques avec engagements de service"
+      },
+      {
+        "id": "M2-1.7-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Les services numériques sont-ils accessibles sur au moins 2 canaux différents ?",
+        "proof": "Rapport de disponibilité des services sur les différents canaux"
+      },
+      {
+        "id": "M2-1.7-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Les SLAs des services numériques sont-ils mesurés et respectés ?",
+        "proof": "Tableau de bord de conformité SLA"
+      },
+      {
+        "id": "M2-1.7-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "Les services numériques sont-ils améliorés sur la base des retours utilisateurs ?",
+        "proof": "Rapport d'amélioration des services basé sur les feedbacks"
+      }
+    ],
+    "kpiField": {
+      "label": "Taux de services numériques disponibles 24/7",
+      "unit": "%",
+      "formula": "(services disponibles 24/7 / services total) × 100",
+      "helpText": "Indiquez le pourcentage de services numériques accessibles 24h/24 et 7j/7"
+    },
+    "thresholds": {
+      "L1": 10,
+      "L2": 25,
+      "L3": 50,
+      "L4": 75,
+      "L5": 90
+    }
+  },
+  {
+    "id": "M2-2.1",
+    "modelType": "M2",
+    "subdimension": "Infrastructure IT managée",
+    "axis": 2,
+    "axisLabel": "Technologique",
+    "references": [
+      "ISO 20000",
+      "ITIL 4",
+      "CMMI V3.0"
+    ],
+    "definition": "Infrastructure IT documentée, supervisée et maintenue selon des procédures formalisées",
+    "questions": [
+      {
+        "id": "M2-2.1-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Une CMDB (Configuration Management Database) ou équivalent est-elle maintenue ?",
+        "proof": "CMDB ou inventaire des configurations IT documenté"
+      },
+      {
+        "id": "M2-2.1-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "L'infrastructure IT est-elle supervisée en temps réel par des outils de monitoring ?",
+        "proof": "Rapport de supervision IT avec alertes et disponibilité"
+      },
+      {
+        "id": "M2-2.1-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Les performances de l'infrastructure sont-elles mesurées vs les SLAs définis ?",
+        "proof": "Rapport de performance infrastructure vs SLAs"
+      },
+      {
+        "id": "M2-2.1-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "Un plan de capacité IT est-il maintenu et mis à jour annuellement ?",
+        "proof": "Plan de capacité IT validé"
+      }
+    ],
+    "kpiField": {
+      "label": "Taux de disponibilité de l'infrastructure IT",
+      "unit": "%",
+      "formula": "(heures infrastructure disponible / heures totales) × 100",
+      "helpText": "Indiquez le taux de disponibilité global de l'infrastructure IT (serveurs, réseau, systèmes)"
+    },
+    "thresholds": {
+      "L1": 70,
+      "L2": 85,
+      "L3": 95,
+      "L4": 99,
+      "L5": 99.9
+    }
+  },
+  {
+    "id": "M2-2.2",
+    "modelType": "M2",
+    "subdimension": "Sécurité informatique avancée",
+    "axis": 2,
+    "axisLabel": "Technologique",
+    "references": [
+      "ISO 27001",
+      "NIST CSF",
+      "CMMI V3.0 SEC"
+    ],
+    "definition": "Dispositif de sécurité multicouche avec PSSI, gestion des accès, surveillance et réponse aux incidents",
+    "questions": [
+      {
+        "id": "M2-2.2-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Une Politique de Sécurité des Systèmes d'Information (PSSI) est-elle formalisée et validée ?",
+        "proof": "PSSI approuvée par la direction"
+      },
+      {
+        "id": "M2-2.2-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Les mesures de sécurité (firewall, antivirus, MFA, chiffrement) sont-elles déployées ?",
+        "proof": "Rapport de conformité aux mesures de sécurité PSSI"
+      },
+      {
+        "id": "M2-2.2-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Des tests d'intrusion ou audits de sécurité sont-ils réalisés annuellement ?",
+        "proof": "Rapport de test d'intrusion ou d'audit de sécurité"
+      },
+      {
+        "id": "M2-2.2-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "Un plan de réponse aux incidents de sécurité est-il documenté et testé ?",
+        "proof": "Plan de réponse aux incidents IT testé"
+      }
+    ],
+    "kpiField": {
+      "label": "Temps moyen de détection d'un incident (MTTD)",
+      "unit": "heures",
+      "formula": "Somme des délais de détection / nombre d'incidents",
+      "helpText": "Indiquez le temps moyen (en heures) entre l'occurrence d'un incident de sécurité et sa détection"
+    },
+    "thresholds": {
+      "L1": 720,
+      "L2": 240,
+      "L3": 72,
+      "L4": 24,
+      "L5": 4
+    }
+  },
+  {
+    "id": "M2-2.3",
+    "modelType": "M2",
+    "subdimension": "Gestion des données structurées",
+    "axis": 2,
+    "axisLabel": "Technologique",
+    "references": [
+      "DAMA DMBOK",
+      "ISO 8000",
+      "COBIT 2019 APO14"
+    ],
+    "definition": "Gouvernance des données avec politique de qualité, classification, protection et archivage",
+    "questions": [
+      {
+        "id": "M2-2.3-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Une politique de gestion et de qualité des données est-elle définie ?",
+        "proof": "Politique de gestion des données validée"
+      },
+      {
+        "id": "M2-2.3-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Les données sont-elles classifiées, documentées et accessibles aux utilisateurs autorisés ?",
+        "proof": "Catalogue de données avec classification et droits d'accès"
+      },
+      {
+        "id": "M2-2.3-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "La qualité des données est-elle mesurée (complétude, exactitude, fraîcheur) ?",
+        "proof": "Rapport de qualité des données"
+      },
+      {
+        "id": "M2-2.3-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "Des actions correctives de qualité des données sont-elles menées régulièrement ?",
+        "proof": "Plan d'amélioration de la qualité des données"
+      }
+    ],
+    "kpiField": {
+      "label": "Score de qualité des données",
+      "unit": "%",
+      "formula": "(données conformes aux critères qualité / données totales) × 100",
+      "helpText": "Indiquez le pourcentage de données qui respectent les critères de qualité définis (complétude, exactitude, fraîcheur)"
+    },
+    "thresholds": {
+      "L1": 20,
+      "L2": 40,
+      "L3": 65,
+      "L4": 82,
+      "L5": 95
+    }
+  },
+  {
+    "id": "M2-2.4",
+    "modelType": "M2",
+    "subdimension": "Continuité des activités IT",
+    "axis": 2,
+    "axisLabel": "Technologique",
+    "references": [
+      "ISO 22301",
+      "COBIT 2019 DSS04"
+    ],
+    "definition": "Plan de continuité et de reprise après sinistre formalisé, testé et maintenu",
+    "questions": [
+      {
+        "id": "M2-2.4-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Un Plan de Continuité des Activités (PCA) et un Plan de Reprise (PRA) IT sont-ils documentés ?",
+        "proof": "PCA/PRA IT documenté et validé"
+      },
+      {
+        "id": "M2-2.4-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Des sauvegardes testées et des procédures de reprise sont-elles opérationnelles ?",
+        "proof": "Rapport de test de restauration des sauvegardes"
+      },
+      {
+        "id": "M2-2.4-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Le PCA/PRA est-il testé au moins annuellement par simulation d'incident ?",
+        "proof": "Rapport d'exercice de continuité IT"
+      },
+      {
+        "id": "M2-2.4-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "Le PCA/PRA est-il mis à jour après chaque test ou incident majeur ?",
+        "proof": "Journal de mise à jour PCA/PRA"
+      }
+    ],
+    "kpiField": {
+      "label": "RTO (Recovery Time Objective) cible atteint",
+      "unit": "%",
+      "formula": "(incidents récupérés dans le RTO / incidents totaux) × 100",
+      "helpText": "Indiquez le pourcentage d'incidents informatiques majeurs qui ont été résolus dans le délai RTO défini dans le PRA"
+    },
+    "thresholds": {
+      "L1": 10,
+      "L2": 30,
+      "L3": 60,
+      "L4": 85,
+      "L5": 98
+    }
+  },
+  {
+    "id": "M2-2.5",
+    "modelType": "M2",
+    "subdimension": "Intégration des systèmes et interopérabilité",
+    "axis": 2,
+    "axisLabel": "Technologique",
+    "references": [
+      "ISO 11179",
+      "EU eIDAS",
+      "COBIT 2019"
+    ],
+    "definition": "Capacité d'échange et d'intégration des systèmes internes et avec les partenaires externes",
+    "questions": [
+      {
+        "id": "M2-2.5-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Une cartographie des intégrations entre systèmes est-elle documentée ?",
+        "proof": "Cartographie des flux d'intégration IT"
+      },
+      {
+        "id": "M2-2.5-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Des APIs ou interfaces standardisées sont-elles déployées pour les échanges inter-systèmes ?",
+        "proof": "Registre des APIs et interfaces d'intégration opérationnelles"
+      },
+      {
+        "id": "M2-2.5-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Les échanges de données entre systèmes sont-ils monitorés et les erreurs traitées ?",
+        "proof": "Tableau de bord de supervision des flux d'intégration"
+      },
+      {
+        "id": "M2-2.5-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "L'architecture d'intégration est-elle revue pour optimiser les flux de données ?",
+        "proof": "Rapport de revue d'architecture d'intégration"
+      }
+    ],
+    "kpiField": {
+      "label": "Taux de succès des échanges inter-systèmes",
+      "unit": "%",
+      "formula": "(échanges réussis / échanges tentés) × 100",
+      "helpText": "Indiquez le taux de succès des échanges de données automatisés entre les différents systèmes informatiques"
+    },
+    "thresholds": {
+      "L1": 50,
+      "L2": 75,
+      "L3": 90,
+      "L4": 98,
+      "L5": 99.5
+    }
+  },
+  {
+    "id": "M2-2.6",
+    "modelType": "M2",
+    "subdimension": "Support IT structuré",
+    "axis": 2,
+    "axisLabel": "Technologique",
+    "references": [
+      "ITIL 4",
+      "ISO 20000"
+    ],
+    "definition": "Service desk formalisé avec gestion des incidents, des demandes et des problèmes",
+    "questions": [
+      {
+        "id": "M2-2.6-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Un système de ticketing IT (ITSM) est-il en place pour gérer les incidents et demandes ?",
+        "proof": "Outil ITSM opérationnel avec procédures documentées"
+      },
+      {
+        "id": "M2-2.6-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Tous les incidents et demandes IT sont-ils enregistrés et traités dans l'outil ITSM ?",
+        "proof": "Rapport ITSM avec taux de couverture des tickets"
+      },
+      {
+        "id": "M2-2.6-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Les KPIs du support (MTTR, taux de résolution, satisfaction) sont-ils mesurés ?",
+        "proof": "Tableau de bord support IT avec KPIs"
+      },
+      {
+        "id": "M2-2.6-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "L'analyse des causes profondes des incidents récurrents est-elle pratiquée ?",
+        "proof": "Rapports d'analyse cause racine (RCA)"
+      }
+    ],
+    "kpiField": {
+      "label": "Temps moyen de résolution des incidents (MTTR)",
+      "unit": "heures",
+      "formula": "Somme des temps de résolution / nombre d'incidents",
+      "helpText": "Indiquez le temps moyen (en heures) pour résoudre un incident informatique du signalement à la clôture"
+    },
+    "thresholds": {
+      "L1": 72,
+      "L2": 48,
+      "L3": 24,
+      "L4": 8,
+      "L5": 2
+    }
+  },
+  {
+    "id": "M2-2.7",
+    "modelType": "M2",
+    "subdimension": "Connectivité avancée et mobilité",
+    "axis": 2,
+    "axisLabel": "Technologique",
+    "references": [
+      "ITU",
+      "ISO 27001",
+      "ITIL 4"
+    ],
+    "definition": "Infrastructure réseau haute disponibilité, sécurisée, permettant le travail à distance et mobile",
+    "questions": [
+      {
+        "id": "M2-2.7-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Un plan de connectivité incluant le travail à distance (VPN, accès mobile) est-il documenté ?",
+        "proof": "Architecture réseau et politique d'accès à distance"
+      },
+      {
+        "id": "M2-2.7-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Des accès distants sécurisés (VPN, MFA) sont-ils opérationnels pour les agents concernés ?",
+        "proof": "Rapport de déploiement des accès distants sécurisés"
+      },
+      {
+        "id": "M2-2.7-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "La performance et la sécurité des accès distants sont-elles mesurées et auditées ?",
+        "proof": "Rapport de performance réseau et audit des accès distants"
+      },
+      {
+        "id": "M2-2.7-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "La capacité réseau est-elle ajustée en fonction de la croissance des usages ?",
+        "proof": "Plan de montée en charge réseau"
+      }
+    ],
+    "kpiField": {
+      "label": "Taux d'agents ayant accès au télétravail sécurisé",
+      "unit": "%",
+      "formula": "(agents pouvant télétravailler sécurisément / agents concernés) × 100",
+      "helpText": "Indiquez le pourcentage d'agents pouvant accéder à distance aux ressources informatiques de manière sécurisée"
+    },
+    "thresholds": {
+      "L1": 10,
+      "L2": 30,
+      "L3": 60,
+      "L4": 80,
+      "L5": 95
+    }
+  },
+  {
+    "id": "M2-3.1",
+    "modelType": "M2",
+    "subdimension": "Programme de formation numérique continu",
+    "axis": 3,
+    "axisLabel": "Culturel",
+    "references": [
+      "DigComp 2.2",
+      "CMMI V3.0 OT"
+    ],
+    "definition": "Programme de montée en compétences numériques structuré, individualisé et évalué pour l'ensemble du personnel",
+    "questions": [
+      {
+        "id": "M2-3.1-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Un parcours de formation numérique individualisé est-il défini pour chaque catégorie d'agents ?",
+        "proof": "Cartographie des compétences numériques et plan de formation individualisé"
+      },
+      {
+        "id": "M2-3.1-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Les formations numériques planifiées sont-elles réalisées (>80% de couverture) ?",
+        "proof": "Bilan de réalisation du plan de formation numérique"
+      },
+      {
+        "id": "M2-3.1-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "L'impact des formations sur les compétences et la performance est-il évalué ?",
+        "proof": "Rapport d'évaluation de l'impact des formations numériques"
+      },
+      {
+        "id": "M2-3.1-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "Le plan de formation est-il mis à jour selon les nouvelles technologies et les besoins émergents ?",
+        "proof": "Révision du plan de formation avec nouvelles compétences ciblées"
+      }
+    ],
+    "kpiField": {
+      "label": "Nombre moyen d'heures de formation numérique par agent",
+      "unit": "heures/an",
+      "formula": "Total heures formation numérique / nombre d'agents",
+      "helpText": "Indiquez le nombre moyen d'heures de formation aux outils et pratiques numériques par agent et par an"
+    },
+    "thresholds": {
+      "L1": 4,
+      "L2": 8,
+      "L3": 16,
+      "L4": 24,
+      "L5": 40
+    }
+  },
+  {
+    "id": "M2-3.2",
+    "modelType": "M2",
+    "subdimension": "Conduite du changement numérique",
+    "axis": 3,
+    "axisLabel": "Culturel",
+    "references": [
+      "PROSCI ADKAR",
+      "CMMI V3.0 OPM"
+    ],
+    "definition": "Accompagnement structuré du changement lors des transformations numériques (communication, formation, support)",
+    "questions": [
+      {
+        "id": "M2-3.2-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Un plan de conduite du changement est-il élaboré pour chaque projet numérique majeur ?",
+        "proof": "Plan de conduite du changement numérique"
+      },
+      {
+        "id": "M2-3.2-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Les actions de communication et d'accompagnement prévues sont-elles réalisées ?",
+        "proof": "Rapport de réalisation des actions d'accompagnement"
+      },
+      {
+        "id": "M2-3.2-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Le niveau d'adoption et de résistance au changement est-il mesuré ?",
+        "proof": "Enquête sur l'adoption et enquête de résistance au changement"
+      },
+      {
+        "id": "M2-3.2-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "Le plan de conduite du changement est-il ajusté selon les retours terrain ?",
+        "proof": "Révision documentée du plan de conduite du changement"
+      }
+    ],
+    "kpiField": {
+      "label": "Taux d'adoption des nouveaux outils numériques",
+      "unit": "%",
+      "formula": "(utilisateurs actifs du nouvel outil / utilisateurs cibles) × 100",
+      "helpText": "Indiquez le taux d'adoption des outils numériques déployés au cours des 12 derniers mois (utilisateurs actifs / population cible)"
+    },
+    "thresholds": {
+      "L1": 20,
+      "L2": 40,
+      "L3": 65,
+      "L4": 80,
+      "L5": 92
+    }
+  },
+  {
+    "id": "M2-3.3",
+    "modelType": "M2",
+    "subdimension": "Culture de l'innovation numérique",
+    "axis": 3,
+    "axisLabel": "Culturel",
+    "references": [
+      "CMMI V3.0 OPM",
+      "ISO 56002 Innovation"
+    ],
+    "definition": "Environnement favorisant la proposition, l'expérimentation et la diffusion d'innovations numériques",
+    "questions": [
+      {
+        "id": "M2-3.3-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Un dispositif de remontée et d'évaluation des idées numériques est-il formalisé ?",
+        "proof": "Procédure de gestion des idées numériques (boîte à idées, innovation lab...)"
+      },
+      {
+        "id": "M2-3.3-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Des expérimentations numériques (PoC, pilotes) sont-elles régulièrement menées ?",
+        "proof": "Registre des expérimentations numériques réalisées"
+      },
+      {
+        "id": "M2-3.3-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Les résultats des expérimentations sont-ils analysés et capitalisés ?",
+        "proof": "Rapport de retour d'expérience des innovations numériques"
+      },
+      {
+        "id": "M2-3.3-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "Les innovations réussies sont-elles déployées à l'échelle et diffusées ?",
+        "proof": "Rapport de généralisation des innovations numériques validées"
+      }
+    ],
+    "kpiField": {
+      "label": "Nombre d'innovations numériques déployées par an",
+      "unit": "nombre",
+      "formula": "Comptage des innovations numériques mises en production",
+      "helpText": "Indiquez le nombre d'innovations ou d'améliorations numériques (au-delà des changements courants) déployées sur les 12 derniers mois"
+    },
+    "thresholds": {
+      "L1": 0,
+      "L2": 1,
+      "L3": 3,
+      "L4": 6,
+      "L5": 10
+    }
+  },
+  {
+    "id": "M2-3.4",
+    "modelType": "M2",
+    "subdimension": "Engagement et satisfaction des usagers numériques",
+    "axis": 3,
+    "axisLabel": "Culturel",
+    "references": [
+      "ISO 9241",
+      "UN e-Government",
+      "NPS"
+    ],
+    "definition": "Mesure et amélioration de la satisfaction des usagers (citoyens/clients) des services numériques",
+    "questions": [
+      {
+        "id": "M2-3.4-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Un dispositif de mesure de la satisfaction des usagers numériques est-il en place ?",
+        "proof": "Enquête de satisfaction numérique ou NPS documenté"
+      },
+      {
+        "id": "M2-3.4-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Les enquêtes de satisfaction sont-elles réalisées régulièrement (min. annuellement) ?",
+        "proof": "Rapports d'enquête de satisfaction usagers numériques"
+      },
+      {
+        "id": "M2-3.4-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Les résultats de satisfaction sont-ils analysés et partagés avec les équipes concernées ?",
+        "proof": "Rapport d'analyse de satisfaction avec actions identifiées"
+      },
+      {
+        "id": "M2-3.4-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "Des améliorations sont-elles apportées aux services suite aux feedbacks usagers ?",
+        "proof": "Liste des améliorations services réalisées sur la base des retours usagers"
+      }
+    ],
+    "kpiField": {
+      "label": "Score de satisfaction usagers numériques (CSAT)",
+      "unit": "/5",
+      "formula": "Moyenne des scores de satisfaction sur une échelle de 1 à 5",
+      "helpText": "Indiquez le score moyen de satisfaction des usagers vis-à-vis des services numériques (sur une échelle de 1 à 5)"
+    },
+    "thresholds": {
+      "L1": 2,
+      "L2": 2.5,
+      "L3": 3.2,
+      "L4": 4,
+      "L5": 4.5
+    }
+  },
+  {
+    "id": "M2-3.5",
+    "modelType": "M2",
+    "subdimension": "Partenariats numériques et écosystème",
+    "axis": 3,
+    "axisLabel": "Culturel",
+    "references": [
+      "ISO 44001",
+      "UN e-Government"
+    ],
+    "definition": "Développement de partenariats numériques avec acteurs externes (collectivités, entreprises, universités, startups)",
+    "questions": [
+      {
+        "id": "M2-3.5-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Une stratégie de partenariats numériques est-elle définie avec des acteurs cibles identifiés ?",
+        "proof": "Stratégie de partenariats numériques documentée"
+      },
+      {
+        "id": "M2-3.5-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Des partenariats numériques actifs sont-ils en place avec au moins 2 acteurs externes ?",
+        "proof": "Conventions de partenariat numérique signées"
+      },
+      {
+        "id": "M2-3.5-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "La valeur créée par les partenariats numériques est-elle évaluée ?",
+        "proof": "Rapport d'évaluation des partenariats numériques"
+      },
+      {
+        "id": "M2-3.5-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "Les partenariats numériques sont-ils renouvelés ou étendus selon les résultats ?",
+        "proof": "Bilan et renouvellement des conventions de partenariat"
+      }
+    ],
+    "kpiField": {
+      "label": "Nombre de partenariats numériques actifs",
+      "unit": "nombre",
+      "formula": "Comptage des partenariats numériques formalisés actifs",
+      "helpText": "Indiquez le nombre de partenariats numériques formalisés (conventions signées) actifs avec des acteurs externes"
+    },
+    "thresholds": {
+      "L1": 0,
+      "L2": 1,
+      "L3": 2,
+      "L4": 4,
+      "L5": 6
+    }
+  },
+  {
+    "id": "M2-4.1",
+    "modelType": "M2",
+    "subdimension": "Dématérialisation des processus internes",
+    "axis": 1,
+    "axisLabel": "Organisationnel",
+    "references": [
+      "ISO 9001",
+      "COBIT 2019 BAI09"
+    ],
+    "definition": "Digitalisation des processus administratifs internes pour réduire le papier et améliorer l'efficience",
+    "questions": [
+      {
+        "id": "M2-4.1-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Les processus internes prioritaires à dématérialiser sont-ils identifiés et planifiés ?",
+        "proof": "Cartographie des processus avec plan de dématérialisation"
+      },
+      {
+        "id": "M2-4.1-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Au moins 50% des processus internes prioritaires sont-ils dématérialisés ?",
+        "proof": "Rapport d'état d'avancement de la dématérialisation"
+      },
+      {
+        "id": "M2-4.1-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Les gains de la dématérialisation (temps, coût, erreurs) sont-ils mesurés ?",
+        "proof": "Rapport de mesure des gains de la dématérialisation"
+      },
+      {
+        "id": "M2-4.1-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "Les processus dématérialisés sont-ils régulièrement optimisés ?",
+        "proof": "Rapport d'amélioration des processus dématérialisés"
+      }
+    ],
+    "kpiField": {
+      "label": "Taux de processus internes dématérialisés",
+      "unit": "%",
+      "formula": "(processus internes dématérialisés / processus internes totaux) × 100",
+      "helpText": "Indiquez le pourcentage des processus administratifs internes qui sont entièrement gérés de façon numérique (sans papier)"
+    },
+    "thresholds": {
+      "L1": 10,
+      "L2": 25,
+      "L3": 50,
+      "L4": 75,
+      "L5": 90
+    }
+  },
+  {
+    "id": "M2-4.2",
+    "modelType": "M2",
+    "subdimension": "Accessibilité numérique et inclusion",
+    "axis": 3,
+    "axisLabel": "Culturel",
+    "references": [
+      "WCAG 2.1",
+      "ISO 9241",
+      "UN CRPD"
+    ],
+    "definition": "Garantie d'accessibilité des services numériques à tous les usagers, y compris les personnes en situation de handicap et les moins connectés",
+    "questions": [
+      {
+        "id": "M2-4.2-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Un référentiel d'accessibilité numérique est-il adopté et documenté ?",
+        "proof": "Politique d'accessibilité numérique (RGAA ou équivalent)"
+      },
+      {
+        "id": "M2-4.2-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Les services numériques sont-ils conformes aux standards d'accessibilité (WCAG 2.1) ?",
+        "proof": "Audit d'accessibilité numérique (WCAG 2.1 ou RGAA)"
+      },
+      {
+        "id": "M2-4.2-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Des tests d'accessibilité impliquant des utilisateurs en situation de handicap sont-ils menés ?",
+        "proof": "Rapport de tests utilisateurs accessibilité"
+      },
+      {
+        "id": "M2-4.2-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "Les non-conformités d'accessibilité sont-elles corrigées selon un plan d'action défini ?",
+        "proof": "Plan d'action d'accessibilité numérique avec jalons"
+      }
+    ],
+    "kpiField": {
+      "label": "Score de conformité WCAG 2.1 (accessibilité)",
+      "unit": "%",
+      "formula": "(critères WCAG 2.1 conformes / critères applicables) × 100",
+      "helpText": "Indiquez le taux de conformité de vos services numériques principaux aux standards d'accessibilité WCAG 2.1"
+    },
+    "thresholds": {
+      "L1": 10,
+      "L2": 30,
+      "L3": 60,
+      "L4": 80,
+      "L5": 95
+    }
+  },
+  {
+    "id": "M2-5.1",
+    "modelType": "M2",
+    "subdimension": "Tableau de bord de performance numérique",
+    "axis": 1,
+    "axisLabel": "Organisationnel",
+    "references": [
+      "ISO 38500",
+      "COBIT 2019 MEA01"
+    ],
+    "definition": "Dispositif de pilotage de la performance numérique avec KPIs, tableaux de bord et reporting régulier",
+    "questions": [
+      {
+        "id": "M2-5.1-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Un ensemble de KPIs de performance numérique est-il défini et documenté ?",
+        "proof": "Bibliothèque de KPIs numériques validée"
+      },
+      {
+        "id": "M2-5.1-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Un tableau de bord de performance numérique est-il alimenté et consulté régulièrement ?",
+        "proof": "Tableau de bord numérique actualisé au moins mensuellement"
+      },
+      {
+        "id": "M2-5.1-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Les écarts de performance sont-ils analysés et des actions correctives engagées ?",
+        "proof": "Rapport de revue de performance numérique"
+      },
+      {
+        "id": "M2-5.1-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "Les KPIs sont-ils revus et ajustés annuellement pour rester pertinents ?",
+        "proof": "Révision annuelle des KPIs numériques"
+      }
+    ],
+    "kpiField": {
+      "label": "Taux de KPIs numériques dans les objectifs",
+      "unit": "%",
+      "formula": "(objectifs numériques avec KPI mesurable / objectifs numériques total) × 100",
+      "helpText": "Indiquez le pourcentage des objectifs numériques qui sont associés à au moins un KPI mesurable"
+    },
+    "thresholds": {
+      "L1": 10,
+      "L2": 30,
+      "L3": 60,
+      "L4": 80,
+      "L5": 95
+    }
+  },
+  {
+    "id": "M2-5.2",
+    "modelType": "M2",
+    "subdimension": "Gestion des changements IT",
+    "axis": 1,
+    "axisLabel": "Organisationnel",
+    "references": [
+      "ITIL 4 Change Enablement",
+      "COBIT 2019 BAI06"
+    ],
+    "definition": "Processus formalisé de gestion des changements IT (CAB, tests, rollback) pour minimiser les risques",
+    "questions": [
+      {
+        "id": "M2-5.2-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Un processus de gestion des changements IT (RFC, CAB) est-il formalisé ?",
+        "proof": "Procédure de gestion des changements IT avec formulaire RFC"
+      },
+      {
+        "id": "M2-5.2-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Tous les changements IT sont-ils soumis au processus de validation avant mise en production ?",
+        "proof": "Registre des changements IT avec taux de couverture"
+      },
+      {
+        "id": "M2-5.2-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "Le taux de changements réussis sans incident est-il mesuré ?",
+        "proof": "KPI de taux de succès des changements IT"
+      },
+      {
+        "id": "M2-5.2-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "Les post-implémentation reviews (PIR) sont-elles systématiques pour les changements majeurs ?",
+        "proof": "Rapports PIR des changements IT majeurs"
+      }
+    ],
+    "kpiField": {
+      "label": "Taux de changements IT sans incident (succès)",
+      "unit": "%",
+      "formula": "(changements sans incident / changements totaux) × 100",
+      "helpText": "Indiquez le pourcentage de changements IT mis en production qui n'ont pas causé d'incident ni nécessité de rollback"
+    },
+    "thresholds": {
+      "L1": 50,
+      "L2": 70,
+      "L3": 85,
+      "L4": 95,
+      "L5": 99
+    }
+  },
+  {
+    "id": "M2-5.3",
+    "modelType": "M2",
+    "subdimension": "Reporting et communication numérique",
+    "axis": 1,
+    "axisLabel": "Organisationnel",
+    "references": [
+      "COBIT 2019 MEA01",
+      "GRI Standards"
+    ],
+    "definition": "Communication transparente et régulière sur la performance numérique vers les parties prenantes internes et externes",
+    "questions": [
+      {
+        "id": "M2-5.3-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Un plan de communication sur la transformation numérique est-il défini pour les parties prenantes ?",
+        "proof": "Plan de communication numérique avec cibles et fréquences"
+      },
+      {
+        "id": "M2-5.3-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Des rapports de performance numérique sont-ils publiés régulièrement (a minima trimestriellement) ?",
+        "proof": "Rapports trimestriels de performance numérique publiés"
+      },
+      {
+        "id": "M2-5.3-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "La satisfaction des parties prenantes vis-à-vis de la communication numérique est-elle mesurée ?",
+        "proof": "Enquête de satisfaction sur la communication numérique"
+      },
+      {
+        "id": "M2-5.3-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "Le reporting numérique est-il amélioré selon les retours des parties prenantes ?",
+        "proof": "Rapport de révision du plan de communication numérique"
+      }
+    ],
+    "kpiField": {
+      "label": "Taux de rapports numériques publiés dans les délais",
+      "unit": "%",
+      "formula": "(rapports numériques publiés à temps / rapports planifiés) × 100",
+      "helpText": "Indiquez le pourcentage de rapports de performance numérique publiés dans les délais planifiés"
+    },
+    "thresholds": {
+      "L1": 20,
+      "L2": 50,
+      "L3": 75,
+      "L4": 90,
+      "L5": 100
+    }
+  },
+  {
+    "id": "M2-6.1",
+    "modelType": "M2",
+    "subdimension": "Collaboration numérique interne",
+    "axis": 3,
+    "axisLabel": "Culturel",
+    "references": [
+      "DigComp 2.2",
+      "Microsoft Work Trend Index"
+    ],
+    "definition": "Adoption d'outils de collaboration numérique (messagerie, visioconférence, espaces de travail partagés) par l'ensemble du personnel",
+    "questions": [
+      {
+        "id": "M2-6.1-P",
+        "phase": "P",
+        "weight": 0.3,
+        "label": "Un socle d'outils de collaboration numérique (messagerie, visio, GED) est-il défini et déployé ?",
+        "proof": "Catalogue des outils de collaboration déployés avec licences"
+      },
+      {
+        "id": "M2-6.1-D",
+        "phase": "D",
+        "weight": 0.4,
+        "label": "Les outils de collaboration sont-ils utilisés quotidiennement par plus de 80% des agents ?",
+        "proof": "Rapport d'usage des outils de collaboration (statistiques admin)"
+      },
+      {
+        "id": "M2-6.1-C",
+        "phase": "C",
+        "weight": 0.2,
+        "label": "La productivité et la satisfaction liées aux outils de collaboration sont-elles mesurées ?",
+        "proof": "Enquête de satisfaction sur les outils de collaboration"
+      },
+      {
+        "id": "M2-6.1-A",
+        "phase": "A",
+        "weight": 0.1,
+        "label": "Les pratiques de collaboration numérique sont-elles améliorées via des formations et des guides de bonnes pratiques ?",
+        "proof": "Guide de bonnes pratiques de collaboration numérique publié"
+      }
+    ],
+    "kpiField": {
+      "label": "Taux d'agents utilisant quotidiennement les outils de collaboration",
+      "unit": "%",
+      "formula": "(agents actifs quotidiens sur outils collab / agents total) × 100",
+      "helpText": "Indiquez le pourcentage d'agents qui utilisent au moins un outil de collaboration numérique (messagerie, visio...) chaque jour"
+    },
+    "thresholds": {
+      "L1": 20,
+      "L2": 40,
+      "L3": 65,
+      "L4": 82,
+      "L5": 95
+    }
+  }
+]

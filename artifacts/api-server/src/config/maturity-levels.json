@@ -1,0 +1,57 @@
+[
+  {
+    "level": 1,
+    "label": "Initial",
+    "minScore": 0,
+    "maxScore": 20,
+    "color": "#C00000",
+    "bgColor": "#fef2f2",
+    "textColor": "#991b1b",
+    "description": "Processus imprévisibles, réactifs, non documentés. Aucune gouvernance.",
+    "shortDesc": "Niveau initial — aucune gouvernance digitale"
+  },
+  {
+    "level": 2,
+    "label": "Géré",
+    "minScore": 21,
+    "maxScore": 40,
+    "color": "#C55A11",
+    "bgColor": "#fff7ed",
+    "textColor": "#9a3412",
+    "description": "Processus planifiés et contrôlés selon une politique formelle.",
+    "shortDesc": "Niveau géré — processus partiellement formalisés"
+  },
+  {
+    "level": 3,
+    "label": "Structuré",
+    "minScore": 41,
+    "maxScore": 60,
+    "color": "#F5C518",
+    "bgColor": "#fefce8",
+    "textColor": "#854d0e",
+    "description": "Processus bien caractérisés, décrits dans des normes organisationnelles.",
+    "shortDesc": "Niveau structuré — processus standardisés"
+  },
+  {
+    "level": 4,
+    "label": "Intégré",
+    "minScore": 61,
+    "maxScore": 80,
+    "color": "#2E75B6",
+    "bgColor": "#eff6ff",
+    "textColor": "#1e40af",
+    "description": "Processus contrôlés par des métriques quantitatives et data-driven.",
+    "shortDesc": "Niveau intégré — pilotage par les données"
+  },
+  {
+    "level": 5,
+    "label": "Optimisé",
+    "minScore": 81,
+    "maxScore": 100,
+    "color": "#1D7044",
+    "bgColor": "#f0fdf4",
+    "textColor": "#166534",
+    "description": "Amélioration continue, IA prescriptive, excellence opérationnelle.",
+    "shortDesc": "Niveau optimisé — excellence digitale"
+  }
+]
