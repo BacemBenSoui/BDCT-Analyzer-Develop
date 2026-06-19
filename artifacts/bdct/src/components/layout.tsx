@@ -46,11 +46,13 @@ export function Layout({ children }: LayoutProps) {
         
         <nav className="flex-1 px-4 space-y-1">
           {navItems.map((item) => (
-            <Link key={item.href} href={item.href}>
-              <a className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-primary-foreground/10 transition-colors">
-                <item.icon className="h-4 w-4" />
-                <span>{item.label}</span>
-              </a>
+            <Link
+              key={item.href}
+              href={item.href}
+              className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-primary-foreground/10 transition-colors"
+            >
+              <item.icon className="h-4 w-4" />
+              <span>{item.label}</span>
             </Link>
           ))}
         </nav>

@@ -1,3 +1,6 @@
 - [BDCT indicator loading](bdct-indicators.md) — use readFileSync+JSON.parse, never dynamic import() with assert JSON in Node 24
 - [BDCT Drizzle patterns](bdct-drizzle.md) — use db.select().limit(1) not db.query.T.findFirst(); conditions typed as SQL<unknown>[]
 - [BDCT Express TypeScript quirks](bdct-express-ts.md) — req.params.id cast as string; extract req.query.* to locals before typeof checks
+- [BDCT generated query hooks](generated-query-hooks.md) — tous les hooks query ET mutation sont dans api.ts généré; aucun custom-hooks.ts nécessaire
+- [BDCT AI service JSON](ai-service-json.md) — Claude peut retourner markdown ou JSON tronqué; toujours extractJson() + max_tokens=800 + fallback
+- [BDCT test response format](test-runner-responses.md) — PDCA: {questionId: "YES"|"NO"}, KPI: {indicatorId+"-KPI": number 0-100}
