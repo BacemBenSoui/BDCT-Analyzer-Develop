@@ -203,17 +203,48 @@ router.get("/:id/results", async (req: AuthenticatedRequest, res): Promise<void>
     res.status(403).json({ error: "Accès refusé" }); return;
   }
   const structure = await findStructure(session.structureId);
-  const scores = session.scores as any;
-  const maturityColors: Record<number, { label: string; color: string }> = {
+
+  // Load indicators and recalculate scores fresh from responses (ensures correct formula for all sessions)
+  const indicators = loadIndicators(session.modelType as string);
+  const responses = (session.responses ?? {}) as Record<string, unknown>;
+
+  // Build indicator metadata map from config (id → name/axisLabel/axis)
+  const configFile = path.resolve(workspaceRoot, `artifacts/api-server/src/config/indicators-${(session.modelType as string).toLowerCase()}.json`);
+  const indicatorMeta: Record<string, { name: string; axisLabel: string; axis: number }> = {};
+  try {
+    const config = JSON.parse(readFileSync(configFile, "utf-8")) as Record<string, { id: string; subdimension: string; axisLabel: string; axis: number }>;
+    for (const ind of Object.values(config)) {
+      indicatorMeta[ind.id] = { name: ind.subdimension, axisLabel: ind.axisLabel, axis: ind.axis };
+    }
+  } catch {}
+
+  // Recalculate with current formula (fixes legacy sessions where kpiScore=0 caused finalScore=0)
+  let computedResult = (session.scores as any) ?? {};
+  if (indicators.length > 0 && Object.keys(responses).length > 0) {
+    try {
+      computedResult = calculateScore(session.modelType as string, indicators, responses);
+    } catch { /* fallback to stored scores */ }
+  }
+
+  const rawScores: Record<string, unknown> = computedResult?.scores ?? {};
+  const enrichedScores: Record<string, unknown> = {};
+  for (const [indId, score] of Object.entries(rawScores)) {
+    const meta = indicatorMeta[indId];
+    enrichedScores[indId] = { ...(score as object), name: meta?.name ?? indId, axisLabel: meta?.axisLabel ?? "", axis: meta?.axis ?? 0 };
+  }
+
+  const maturityInfo: Record<number, { label: string; color: string }> = {
     1: { label: "Initial", color: "#C00000" }, 2: { label: "Géré", color: "#C55A11" },
     3: { label: "Structuré", color: "#F5C518" }, 4: { label: "Intégré", color: "#2E75B6" },
     5: { label: "Optimisé", color: "#1D7044" },
   };
-  const matInfo = session.maturityLevel ? maturityColors[session.maturityLevel] : null;
+  const globalScore = computedResult?.globalScore ?? (session.globalScore ? Number(session.globalScore) : null);
+  const matLevel = computedResult?.maturityLevel ?? session.maturityLevel;
+  const matInfo = matLevel ? maturityInfo[matLevel as number] : null;
   res.json({
     id: session.id, modelType: session.modelType, status: session.status,
-    maturityLevel: session.maturityLevel, globalScore: session.globalScore ? Number(session.globalScore) : null,
-    scores: scores?.scores ?? {}, axisScores: scores?.axisScores ?? { org: 0, tech: 0, cult: 0 },
+    maturityLevel: matLevel, globalScore,
+    scores: enrichedScores, axisScores: computedResult?.axisScores ?? { org: 0, tech: 0, cult: 0 },
     maturityLabel: matInfo?.label ?? null, maturityColor: matInfo?.color ?? null,
     structure, submittedAt: session.submittedAt?.toISOString() ?? null,
   });

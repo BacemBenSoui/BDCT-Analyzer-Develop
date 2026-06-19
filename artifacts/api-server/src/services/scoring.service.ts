@@ -51,6 +51,21 @@ function computeKPIScore(indicatorId: string, responses: Record<string, unknown>
   return Math.min(100, Math.max(0, rawValue));
 }
 
+function isKPIEntered(indicatorId: string, responses: Record<string, unknown>): boolean {
+  const kpiKey = `${indicatorId}-KPI`;
+  const raw = responses[kpiKey];
+  return raw !== undefined && raw !== null && raw !== "" && Number(raw) > 0;
+}
+
+/**
+ * finalScore:
+ *  - KPI saisi > 0 → pdcaScore × kpiScore (0-100)
+ *  - KPI absent → pdcaScore × 100 (score basé uniquement sur PDCA)
+ */
+function computeFinalScore(pdcaScore: number, kpiScore: number, kpiEntered: boolean): number {
+  return kpiEntered ? pdcaScore * kpiScore : pdcaScore * 100;
+}
+
 export function calculateM1Score(
   indicators: Array<{
     id: string;
@@ -65,7 +80,8 @@ export function calculateM1Score(
   for (const ind of indicators) {
     const pdcaScore = computePDCAScore(ind.questions, responses);
     const kpiScore = computeKPIScore(ind.id, responses);
-    const finalScore = pdcaScore * kpiScore;
+    const kpiEntered = isKPIEntered(ind.id, responses);
+    const finalScore = computeFinalScore(pdcaScore, kpiScore, kpiEntered);
 
     const matLevel = getMaturityLevel(finalScore);
     scores[ind.id] = { id: ind.id, pdcaScore, kpiScore, finalScore, maturityLevel: matLevel };
@@ -117,7 +133,8 @@ export function calculateM2Score(
   for (const ind of indicators) {
     const pdcaScore = computePDCAScore(ind.questions, responses);
     const kpiScore = computeKPIScore(ind.id, responses);
-    const finalScore = pdcaScore * kpiScore;
+    const kpiEntered = isKPIEntered(ind.id, responses);
+    const finalScore = computeFinalScore(pdcaScore, kpiScore, kpiEntered);
     const matLevel = getMaturityLevel(finalScore);
     scores[ind.id] = { id: ind.id, pdcaScore, kpiScore, finalScore, maturityLevel: matLevel };
     const axisKey = String(ind.axis);
@@ -167,7 +184,8 @@ export function calculateM3Score(
   for (const ind of indicators) {
     const pdcaScore = computePDCAScore(ind.questions, responses);
     const kpiScore = computeKPIScore(ind.id, responses);
-    const finalScore = pdcaScore * kpiScore;
+    const kpiEntered = isKPIEntered(ind.id, responses);
+    const finalScore = computeFinalScore(pdcaScore, kpiScore, kpiEntered);
     const matLevel = getMaturityLevel(finalScore);
     scores[ind.id] = { id: ind.id, pdcaScore, kpiScore, finalScore, maturityLevel: matLevel };
     const shortCode = ind.id.replace("M3-", "");
